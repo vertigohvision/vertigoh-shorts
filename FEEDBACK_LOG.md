@@ -39,3 +39,13 @@ Breakdowns: `references/kai_yt_<id>/breakdown.md`. Diagnosis: `references/WINNER
 *Still needed from Kai (YouTube Studio): retention graphs, avg % viewed, viewed-vs-swiped-away %,
 and impressions. In particular, check for a channel-wide dip since October, because all 3 flops were
 posted 2026-10-15 → 11-06.*
+
+### [2026-12-07] filmtools-workshop / Free pocket camera workshop, Dec 12 (announcement)
+- Source: Frame.io 00 PHONE INBOX. A-roll IMG_7657 (Film Tools sign, main) + IMG_7654 (downtown Burbank cut-in); 10 B-roll clips
+- Format: promo / announcement talking head   Caption mode: word (A-roll) / chunk (B-roll)   Length: ~24.7s
+- Hook (first line + first frame): "Los Angeles, if you're in the area and you wanna learn how to use your pocket camera"; Kai walking in under the Film Tools sign
+- Choices I made & why: cut the doubled "best of your ability / best disposal"; punch-ins hide same-angle jumps; V2 cuts to the Burbank take right on "downtown Burbank" for a location change mid-video. Notes + B-roll plan in `projects/2026-12-07-filmtools-workshop/NOTES.md`
+- Kai's notes: (pending)
+- Posted:
+- 7-day numbers:
+- Lesson:

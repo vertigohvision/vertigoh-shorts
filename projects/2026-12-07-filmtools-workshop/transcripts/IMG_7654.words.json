@@ -1,0 +1,416 @@
+[
+ {
+  "word": "Ready?",
+  "start": 0.0,
+  "end": 0.5,
+  "prob": 0.359
+ },
+ {
+  "word": "Yep,",
+  "start": 1.04,
+  "end": 1.12,
+  "prob": 0.386
+ },
+ {
+  "word": "speeding.",
+  "start": 1.3,
+  "end": 1.6,
+  "prob": 0.363
+ },
+ {
+  "word": "Okay,",
+  "start": 1.96,
+  "end": 2.02,
+  "prob": 0.461
+ },
+ {
+  "word": "if",
+  "start": 2.6,
+  "end": 2.78,
+  "prob": 0.958
+ },
+ {
+  "word": "you",
+  "start": 2.78,
+  "end": 2.92,
+  "prob": 0.999
+ },
+ {
+  "word": "want",
+  "start": 2.92,
+  "end": 3.04,
+  "prob": 0.961
+ },
+ {
+  "word": "to",
+  "start": 3.04,
+  "end": 3.1,
+  "prob": 0.999
+ },
+ {
+  "word": "learn",
+  "start": 3.1,
+  "end": 3.2,
+  "prob": 0.998
+ },
+ {
+  "word": "how",
+  "start": 3.2,
+  "end": 3.3,
+  "prob": 0.996
+ },
+ {
+  "word": "to",
+  "start": 3.3,
+  "end": 3.38,
+  "prob": 0.998
+ },
+ {
+  "word": "get",
+  "start": 3.38,
+  "end": 3.48,
+  "prob": 0.998
+ },
+ {
+  "word": "better",
+  "start": 3.48,
+  "end": 3.72,
+  "prob": 0.999
+ },
+ {
+  "word": "shots",
+  "start": 3.72,
+  "end": 4.06,
+  "prob": 0.998
+ },
+ {
+  "word": "with",
+  "start": 4.06,
+  "end": 4.26,
+  "prob": 0.999
+ },
+ {
+  "word": "your",
+  "start": 4.26,
+  "end": 4.46,
+  "prob": 0.999
+ },
+ {
+  "word": "pocket",
+  "start": 4.46,
+  "end": 4.76,
+  "prob": 0.938
+ },
+ {
+  "word": "camera",
+  "start": 4.76,
+  "end": 5.16,
+  "prob": 0.996
+ },
+ {
+  "word": "I'm",
+  "start": 5.16,
+  "end": 5.38,
+  "prob": 0.796
+ },
+ {
+  "word": "hosting",
+  "start": 5.38,
+  "end": 5.64,
+  "prob": 0.966
+ },
+ {
+  "word": "a",
+  "start": 5.64,
+  "end": 5.82,
+  "prob": 0.885
+ },
+ {
+  "word": "workshop",
+  "start": 5.82,
+  "end": 6.36,
+  "prob": 0.995
+ },
+ {
+  "word": "on",
+  "start": 6.36,
+  "end": 6.74,
+  "prob": 0.933
+ },
+ {
+  "word": "the",
+  "start": 6.74,
+  "end": 6.96,
+  "prob": 0.801
+ },
+ {
+  "word": "12th",
+  "start": 6.96,
+  "end": 7.42,
+  "prob": 0.975
+ },
+ {
+  "word": "of",
+  "start": 7.42,
+  "end": 7.44,
+  "prob": 0.962
+ },
+ {
+  "word": "December",
+  "start": 7.44,
+  "end": 7.88,
+  "prob": 0.971
+ },
+ {
+  "word": "with",
+  "start": 7.88,
+  "end": 8.26,
+  "prob": 0.888
+ },
+ {
+  "word": "Insta360",
+  "start": 8.26,
+  "end": 8.62,
+  "prob": 0.922
+ },
+ {
+  "word": "and",
+  "start": 8.62,
+  "end": 9.36,
+  "prob": 0.889
+ },
+ {
+  "word": "film",
+  "start": 9.36,
+  "end": 9.6,
+  "prob": 0.617
+ },
+ {
+  "word": "tools",
+  "start": 9.6,
+  "end": 9.88,
+  "prob": 0.982
+ },
+ {
+  "word": "where",
+  "start": 9.88,
+  "end": 10.06,
+  "prob": 0.89
+ },
+ {
+  "word": "we're",
+  "start": 10.06,
+  "end": 10.18,
+  "prob": 0.99
+ },
+ {
+  "word": "gonna",
+  "start": 10.18,
+  "end": 10.32,
+  "prob": 0.681
+ },
+ {
+  "word": "take",
+  "start": 10.32,
+  "end": 10.54,
+  "prob": 0.984
+ },
+ {
+  "word": "you",
+  "start": 10.54,
+  "end": 10.76,
+  "prob": 0.999
+ },
+ {
+  "word": "on",
+  "start": 10.76,
+  "end": 11.26,
+  "prob": 0.975
+ },
+ {
+  "word": "a",
+  "start": 11.26,
+  "end": 11.38,
+  "prob": 0.995
+ },
+ {
+  "word": "30",
+  "start": 11.38,
+  "end": 11.5,
+  "prob": 0.974
+ },
+ {
+  "word": "-minute",
+  "start": 11.5,
+  "end": 11.64,
+  "prob": 0.835
+ },
+ {
+  "word": "workshop",
+  "start": 11.64,
+  "end": 12.04,
+  "prob": 0.998
+ },
+ {
+  "word": "And",
+  "start": 12.04,
+  "end": 12.4,
+  "prob": 0.101
+ },
+ {
+  "word": "then",
+  "start": 12.4,
+  "end": 12.54,
+  "prob": 0.996
+ },
+ {
+  "word": "walk",
+  "start": 12.54,
+  "end": 12.78,
+  "prob": 0.998
+ },
+ {
+  "word": "you",
+  "start": 12.78,
+  "end": 13.0,
+  "prob": 0.999
+ },
+ {
+  "word": "around",
+  "start": 13.0,
+  "end": 13.38,
+  "prob": 1.0
+ },
+ {
+  "word": "beautiful",
+  "start": 13.38,
+  "end": 14.0,
+  "prob": 0.948
+ },
+ {
+  "word": "downtown",
+  "start": 14.0,
+  "end": 14.48,
+  "prob": 0.986
+ },
+ {
+  "word": "Burbank",
+  "start": 14.48,
+  "end": 14.9,
+  "prob": 0.992
+ },
+ {
+  "word": "to",
+  "start": 14.9,
+  "end": 15.58,
+  "prob": 0.916
+ },
+ {
+  "word": "give",
+  "start": 15.58,
+  "end": 15.9,
+  "prob": 0.999
+ },
+ {
+  "word": "you",
+  "start": 15.9,
+  "end": 16.56,
+  "prob": 0.993
+ },
+ {
+  "word": "your",
+  "start": 16.56,
+  "end": 16.96,
+  "prob": 0.924
+ },
+ {
+  "word": "hands",
+  "start": 16.96,
+  "end": 17.3,
+  "prob": 0.99
+ },
+ {
+  "word": "-on",
+  "start": 17.3,
+  "end": 17.42,
+  "prob": 0.95
+ },
+ {
+  "word": "experience",
+  "start": 17.42,
+  "end": 17.8,
+  "prob": 0.999
+ },
+ {
+  "word": "with",
+  "start": 17.8,
+  "end": 18.0,
+  "prob": 0.986
+ },
+ {
+  "word": "the",
+  "start": 18.0,
+  "end": 18.12,
+  "prob": 0.991
+ },
+ {
+  "word": "Insta360",
+  "start": 18.12,
+  "end": 18.74,
+  "prob": 0.97
+ },
+ {
+  "word": "Luna",
+  "start": 18.74,
+  "end": 18.98,
+  "prob": 0.811
+ },
+ {
+  "word": "Ultra",
+  "start": 18.98,
+  "end": 19.2,
+  "prob": 0.932
+ },
+ {
+  "word": "Okay,",
+  "start": 19.2,
+  "end": 20.06,
+  "prob": 0.273
+ },
+ {
+  "word": "let",
+  "start": 20.1,
+  "end": 20.18,
+  "prob": 0.991
+ },
+ {
+  "word": "me",
+  "start": 20.18,
+  "end": 20.26,
+  "prob": 1.0
+ },
+ {
+  "word": "try",
+  "start": 20.26,
+  "end": 20.38,
+  "prob": 0.997
+ },
+ {
+  "word": "one",
+  "start": 20.38,
+  "end": 20.52,
+  "prob": 0.973
+ },
+ {
+  "word": "more",
+  "start": 20.52,
+  "end": 20.64,
+  "prob": 0.999
+ },
+ {
+  "word": "time",
+  "start": 20.64,
+  "end": 20.92,
+  "prob": 0.999
+ }
+]

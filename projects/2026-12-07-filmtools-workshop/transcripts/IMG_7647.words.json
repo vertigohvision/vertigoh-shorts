@@ -1,0 +1,74 @@
+[
+ {
+  "word": "See",
+  "start": 0.0,
+  "end": 0.08,
+  "prob": 0.428
+ },
+ {
+  "word": "you,",
+  "start": 0.08,
+  "end": 0.16,
+  "prob": 0.698
+ },
+ {
+  "word": "alright?",
+  "start": 0.26,
+  "end": 0.36,
+  "prob": 0.763
+ },
+ {
+  "word": "Yeah.",
+  "start": 0.56,
+  "end": 0.76,
+  "prob": 0.513
+ },
+ {
+  "word": "Watch",
+  "start": 4.66,
+  "end": 4.74,
+  "prob": 0.676
+ },
+ {
+  "word": "out.",
+  "start": 4.74,
+  "end": 4.88,
+  "prob": 0.958
+ },
+ {
+  "word": "I'm",
+  "start": 5.3,
+  "end": 5.66,
+  "prob": 0.729
+ },
+ {
+  "word": "watching.",
+  "start": 5.66,
+  "end": 5.84,
+  "prob": 0.864
+ },
+ {
+  "word": "Okay.",
+  "start": 10.98,
+  "end": 11.3,
+  "prob": 0.491
+ },
+ {
+  "word": "Watch",
+  "start": 11.58,
+  "end": 11.6,
+  "prob": 0.156
+ },
+ {
+  "word": "out.",
+  "start": 11.6,
+  "end": 11.74,
+  "prob": 0.99
+ },
+ {
+  "word": "Cool.",
+  "start": 12.4,
+  "end": 12.76,
+  "prob": 0.91
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "word": "Maybe",
+  "start": 0.02,
+  "end": 0.54,
+  "prob": 0.839
+ },
+ {
+  "word": "a",
+  "start": 0.54,
+  "end": 0.64,
+  "prob": 0.995
+ },
+ {
+  "word": "little",
+  "start": 0.64,
+  "end": 0.76,
+  "prob": 0.999
+ },
+ {
+  "word": "bit",
+  "start": 0.76,
+  "end": 0.88,
+  "prob": 0.994
+ },
+ {
+  "word": "tighter",
+  "start": 0.88,
+  "end": 1.06,
+  "prob": 0.994
+ },
+ {
+  "word": "too.",
+  "start": 1.06,
+  "end": 1.44,
+  "prob": 0.637
+ }
+]

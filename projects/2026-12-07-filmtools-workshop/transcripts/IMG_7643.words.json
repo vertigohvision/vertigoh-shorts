@@ -1,0 +1,20 @@
+[
+ {
+  "word": "All",
+  "start": 0.4,
+  "end": 0.9,
+  "prob": 0.334
+ },
+ {
+  "word": "right,",
+  "start": 0.9,
+  "end": 1.52,
+  "prob": 0.979
+ },
+ {
+  "word": "yep",
+  "start": 1.68,
+  "end": 2.84,
+  "prob": 0.75
+ }
+]

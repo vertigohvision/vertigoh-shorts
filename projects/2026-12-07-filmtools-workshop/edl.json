@@ -1,0 +1,25 @@
+{
+  "_note": "Times in seconds on the original files from Frame.io > 00 PHONE INBOX. zoom = punch-in factor (1.0 = full frame) to hide same-angle jump cuts.",
+  "sources": {
+    "A": "IMG_7657.mov  (Film Tools sign, full clean take)",
+    "B": "IMG_7654.mov  (downtown Burbank street, partial take)"
+  },
+  "v1_single_take": [
+    {"src": "A", "in": 1.80, "out": 2.55, "zoom": 1.00, "text": "Los Angeles,"},
+    {"src": "A", "in": 2.95, "out": 5.78, "zoom": 1.00, "text": "if you're in the area and you wanna learn how to use your pocket camera"},
+    {"src": "A", "in": 7.06, "out": 11.10, "zoom": 1.12, "text": "I'm partnering with Insta360 and Film Tools to throw a free workshop."},
+    {"src": "A", "in": 11.42, "out": 13.76, "zoom": 1.00, "text": "We're gonna go over 30 minutes of how to use the pocket camera"},
+    {"src": "A", "in": 14.88, "out": 17.72, "zoom": 1.12, "text": "and then we're gonna go to beautiful downtown Burbank"},
+    {"src": "A", "in": 17.72, "out": 25.15, "zoom": 1.12, "text": "to actually film on the ground where we can lend out and let you use your Insta360 Luna Ultra or a borrowed one."},
+    {"src": "A", "in": 25.42, "out": 29.75, "zoom": 1.00, "text": "Come through, it's gonna be a lot of fun. I'll see you on December 12th. Let's go."}
+  ],
+  "v2_burbank_cutin": [
+    {"src": "A", "in": 1.80, "out": 2.55, "zoom": 1.00, "text": "Los Angeles,"},
+    {"src": "A", "in": 2.95, "out": 5.78, "zoom": 1.00, "text": "if you're in the area and you wanna learn how to use your pocket camera"},
+    {"src": "A", "in": 7.06, "out": 11.10, "zoom": 1.12, "text": "I'm partnering with Insta360 and Film Tools to throw a free workshop."},
+    {"src": "A", "in": 11.42, "out": 13.76, "zoom": 1.00, "text": "We're gonna go over 30 minutes of how to use the pocket camera"},
+    {"src": "B", "in": 12.00, "out": 14.95, "zoom": 1.00, "text": "and then walk you around beautiful downtown Burbank"},
+    {"src": "A", "in": 17.72, "out": 25.15, "zoom": 1.12, "text": "to actually film on the ground where we can lend out and let you use your Insta360 Luna Ultra or a borrowed one."},
+    {"src": "A", "in": 25.42, "out": 29.75, "zoom": 1.00, "text": "Come through, it's gonna be a lot of fun. I'll see you on December 12th. Let's go."}
+  ]
+}

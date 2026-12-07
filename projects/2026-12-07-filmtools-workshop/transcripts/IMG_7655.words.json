@@ -1,0 +1,770 @@
+[
+ {
+  "word": "Go",
+  "start": 0.05,
+  "end": 0.53,
+  "prob": 0.549
+ },
+ {
+  "word": "for",
+  "start": 0.53,
+  "end": 0.73,
+  "prob": 0.989
+ },
+ {
+  "word": "it",
+  "start": 0.73,
+  "end": 1.05,
+  "prob": 0.998
+ },
+ {
+  "word": "if",
+  "start": 1.05,
+  "end": 1.79,
+  "prob": 0.011
+ },
+ {
+  "word": "you",
+  "start": 1.79,
+  "end": 1.91,
+  "prob": 0.996
+ },
+ {
+  "word": "live",
+  "start": 1.91,
+  "end": 2.05,
+  "prob": 0.915
+ },
+ {
+  "word": "in",
+  "start": 2.05,
+  "end": 2.13,
+  "prob": 0.997
+ },
+ {
+  "word": "Los",
+  "start": 2.13,
+  "end": 2.31,
+  "prob": 0.989
+ },
+ {
+  "word": "Angeles",
+  "start": 2.31,
+  "end": 2.73,
+  "prob": 0.998
+ },
+ {
+  "word": "or",
+  "start": 2.73,
+  "end": 2.93,
+  "prob": 0.766
+ },
+ {
+  "word": "if",
+  "start": 2.93,
+  "end": 3.09,
+  "prob": 0.973
+ },
+ {
+  "word": "you're",
+  "start": 3.09,
+  "end": 3.25,
+  "prob": 0.989
+ },
+ {
+  "word": "in",
+  "start": 3.25,
+  "end": 3.37,
+  "prob": 0.954
+ },
+ {
+  "word": "Los",
+  "start": 3.37,
+  "end": 3.51,
+  "prob": 0.777
+ },
+ {
+  "word": "Angeles",
+  "start": 3.51,
+  "end": 4.17,
+  "prob": 0.998
+ },
+ {
+  "word": "if",
+  "start": 4.17,
+  "end": 4.43,
+  "prob": 0.396
+ },
+ {
+  "word": "you're",
+  "start": 4.43,
+  "end": 4.61,
+  "prob": 0.993
+ },
+ {
+  "word": "in",
+  "start": 4.61,
+  "end": 4.77,
+  "prob": 0.998
+ },
+ {
+  "word": "Los",
+  "start": 4.77,
+  "end": 4.97,
+  "prob": 0.993
+ },
+ {
+  "word": "Angeles",
+  "start": 4.97,
+  "end": 5.39,
+  "prob": 0.999
+ },
+ {
+  "word": "and",
+  "start": 5.39,
+  "end": 5.53,
+  "prob": 0.597
+ },
+ {
+  "word": "you",
+  "start": 5.53,
+  "end": 5.65,
+  "prob": 0.994
+ },
+ {
+  "word": "want",
+  "start": 5.65,
+  "end": 5.77,
+  "prob": 0.86
+ },
+ {
+  "word": "to",
+  "start": 5.77,
+  "end": 5.85,
+  "prob": 0.883
+ },
+ {
+  "word": "learn",
+  "start": 5.85,
+  "end": 5.93,
+  "prob": 0.925
+ },
+ {
+  "word": "How",
+  "start": 5.93,
+  "end": 6.07,
+  "prob": 0.049
+ },
+ {
+  "word": "do",
+  "start": 6.07,
+  "end": 6.21,
+  "prob": 0.31
+ },
+ {
+  "word": "we",
+  "start": 6.21,
+  "end": 6.57,
+  "prob": 0.723
+ },
+ {
+  "word": "do",
+  "start": 6.57,
+  "end": 6.79,
+  "prob": 0.994
+ },
+ {
+  "word": "I",
+  "start": 6.79,
+  "end": 7.09,
+  "prob": 0.814
+ },
+ {
+  "word": "shook",
+  "start": 7.09,
+  "end": 7.33,
+  "prob": 0.911
+ },
+ {
+  "word": "the",
+  "start": 7.33,
+  "end": 7.49,
+  "prob": 0.777
+ },
+ {
+  "word": "cabinet",
+  "start": 7.49,
+  "end": 7.63,
+  "prob": 0.08
+ },
+ {
+  "word": "if",
+  "start": 7.63,
+  "end": 8.49,
+  "prob": 0.599
+ },
+ {
+  "word": "you",
+  "start": 8.49,
+  "end": 8.61,
+  "prob": 0.997
+ },
+ {
+  "word": "are",
+  "start": 8.61,
+  "end": 8.71,
+  "prob": 0.696
+ },
+ {
+  "word": "in",
+  "start": 8.71,
+  "end": 8.87,
+  "prob": 0.998
+ },
+ {
+  "word": "Los",
+  "start": 8.87,
+  "end": 9.07,
+  "prob": 0.997
+ },
+ {
+  "word": "Angeles",
+  "start": 9.07,
+  "end": 9.39,
+  "prob": 0.999
+ },
+ {
+  "word": "and",
+  "start": 9.39,
+  "end": 9.59,
+  "prob": 0.865
+ },
+ {
+  "word": "want",
+  "start": 9.59,
+  "end": 9.75,
+  "prob": 0.989
+ },
+ {
+  "word": "to",
+  "start": 9.75,
+  "end": 9.85,
+  "prob": 0.999
+ },
+ {
+  "word": "learn",
+  "start": 9.85,
+  "end": 9.97,
+  "prob": 1.0
+ },
+ {
+  "word": "how",
+  "start": 9.97,
+  "end": 10.09,
+  "prob": 0.991
+ },
+ {
+  "word": "to",
+  "start": 10.09,
+  "end": 10.15,
+  "prob": 0.995
+ },
+ {
+  "word": "get",
+  "start": 10.15,
+  "end": 10.27,
+  "prob": 0.997
+ },
+ {
+  "word": "better",
+  "start": 10.27,
+  "end": 10.53,
+  "prob": 0.99
+ },
+ {
+  "word": "shots",
+  "start": 10.53,
+  "end": 10.81,
+  "prob": 0.878
+ },
+ {
+  "word": "with",
+  "start": 10.81,
+  "end": 10.99,
+  "prob": 0.896
+ },
+ {
+  "word": "your",
+  "start": 10.99,
+  "end": 11.21,
+  "prob": 0.81
+ },
+ {
+  "word": "pocket",
+  "start": 11.21,
+  "end": 11.61,
+  "prob": 0.922
+ },
+ {
+  "word": "Camera,",
+  "start": 11.61,
+  "end": 11.99,
+  "prob": 0.125
+ },
+ {
+  "word": "I",
+  "start": 12.13,
+  "end": 12.25,
+  "prob": 0.999
+ },
+ {
+  "word": "am",
+  "start": 12.25,
+  "end": 12.39,
+  "prob": 0.986
+ },
+ {
+  "word": "working",
+  "start": 12.39,
+  "end": 12.73,
+  "prob": 0.999
+ },
+ {
+  "word": "with",
+  "start": 12.73,
+  "end": 13.13,
+  "prob": 0.991
+ },
+ {
+  "word": "instant",
+  "start": 13.13,
+  "end": 13.37,
+  "prob": 0.563
+ },
+ {
+  "word": "360",
+  "start": 13.37,
+  "end": 13.85,
+  "prob": 0.969
+ },
+ {
+  "word": "and",
+  "start": 13.85,
+  "end": 14.53,
+  "prob": 0.995
+ },
+ {
+  "word": "film",
+  "start": 14.53,
+  "end": 14.73,
+  "prob": 0.984
+ },
+ {
+  "word": "tools",
+  "start": 14.73,
+  "end": 14.99,
+  "prob": 0.993
+ },
+ {
+  "word": "to",
+  "start": 14.99,
+  "end": 15.13,
+  "prob": 0.993
+ },
+ {
+  "word": "throw",
+  "start": 15.13,
+  "end": 15.31,
+  "prob": 0.979
+ },
+ {
+  "word": "a",
+  "start": 15.31,
+  "end": 15.53,
+  "prob": 0.998
+ },
+ {
+  "word": "free",
+  "start": 15.53,
+  "end": 16.05,
+  "prob": 0.998
+ },
+ {
+  "word": "workshop",
+  "start": 16.05,
+  "end": 16.71,
+  "prob": 0.976
+ },
+ {
+  "word": "We're",
+  "start": 16.71,
+  "end": 17.03,
+  "prob": 0.848
+ },
+ {
+  "word": "gonna",
+  "start": 17.03,
+  "end": 17.13,
+  "prob": 0.932
+ },
+ {
+  "word": "go",
+  "start": 17.13,
+  "end": 17.29,
+  "prob": 0.999
+ },
+ {
+  "word": "through",
+  "start": 17.29,
+  "end": 17.49,
+  "prob": 0.989
+ },
+ {
+  "word": "30",
+  "start": 17.49,
+  "end": 17.73,
+  "prob": 0.943
+ },
+ {
+  "word": "minutes",
+  "start": 17.73,
+  "end": 17.97,
+  "prob": 0.998
+ },
+ {
+  "word": "of",
+  "start": 17.97,
+  "end": 18.13,
+  "prob": 0.998
+ },
+ {
+  "word": "how",
+  "start": 18.13,
+  "end": 18.27,
+  "prob": 0.999
+ },
+ {
+  "word": "to",
+  "start": 18.27,
+  "end": 18.45,
+  "prob": 0.997
+ },
+ {
+  "word": "use",
+  "start": 18.45,
+  "end": 18.69,
+  "prob": 0.997
+ },
+ {
+  "word": "the",
+  "start": 18.69,
+  "end": 18.83,
+  "prob": 0.99
+ },
+ {
+  "word": "Luna",
+  "start": 18.83,
+  "end": 19.01,
+  "prob": 0.675
+ },
+ {
+  "word": "ultra",
+  "start": 19.01,
+  "end": 19.27,
+  "prob": 0.67
+ },
+ {
+  "word": "or",
+  "start": 19.27,
+  "end": 19.53,
+  "prob": 0.996
+ },
+ {
+  "word": "your",
+  "start": 19.53,
+  "end": 19.69,
+  "prob": 0.998
+ },
+ {
+  "word": "pocket",
+  "start": 19.69,
+  "end": 20.01,
+  "prob": 0.994
+ },
+ {
+  "word": "camera",
+  "start": 20.01,
+  "end": 20.39,
+  "prob": 0.998
+ },
+ {
+  "word": "And",
+  "start": 20.39,
+  "end": 20.91,
+  "prob": 0.521
+ },
+ {
+  "word": "then",
+  "start": 20.91,
+  "end": 21.07,
+  "prob": 1.0
+ },
+ {
+  "word": "we're",
+  "start": 21.07,
+  "end": 21.25,
+  "prob": 0.995
+ },
+ {
+  "word": "gonna",
+  "start": 21.25,
+  "end": 21.37,
+  "prob": 0.675
+ },
+ {
+  "word": "go",
+  "start": 21.37,
+  "end": 21.49,
+  "prob": 0.704
+ },
+ {
+  "word": "to",
+  "start": 21.49,
+  "end": 21.63,
+  "prob": 0.953
+ },
+ {
+  "word": "beautiful",
+  "start": 21.63,
+  "end": 21.97,
+  "prob": 0.964
+ },
+ {
+  "word": "downtown",
+  "start": 21.97,
+  "end": 22.61,
+  "prob": 0.984
+ },
+ {
+  "word": "Burbank",
+  "start": 22.61,
+  "end": 23.15,
+  "prob": 0.967
+ },
+ {
+  "word": "and",
+  "start": 23.15,
+  "end": 23.75,
+  "prob": 0.969
+ },
+ {
+  "word": "actually",
+  "start": 23.75,
+  "end": 24.15,
+  "prob": 0.99
+ },
+ {
+  "word": "walk",
+  "start": 24.15,
+  "end": 24.45,
+  "prob": 0.999
+ },
+ {
+  "word": "you",
+  "start": 24.45,
+  "end": 24.63,
+  "prob": 0.998
+ },
+ {
+  "word": "through",
+  "start": 24.63,
+  "end": 24.83,
+  "prob": 0.999
+ },
+ {
+  "word": "in",
+  "start": 24.83,
+  "end": 25.11,
+  "prob": 0.983
+ },
+ {
+  "word": "person",
+  "start": 25.11,
+  "end": 25.33,
+  "prob": 0.963
+ },
+ {
+  "word": "how",
+  "start": 25.33,
+  "end": 25.47,
+  "prob": 0.945
+ },
+ {
+  "word": "to",
+  "start": 25.47,
+  "end": 25.63,
+  "prob": 1.0
+ },
+ {
+  "word": "practically",
+  "start": 25.63,
+  "end": 26.07,
+  "prob": 0.988
+ },
+ {
+  "word": "use",
+  "start": 26.07,
+  "end": 26.75,
+  "prob": 0.855
+ },
+ {
+  "word": "your",
+  "start": 26.75,
+  "end": 27.17,
+  "prob": 0.849
+ },
+ {
+  "word": "tool",
+  "start": 27.17,
+  "end": 27.51,
+  "prob": 0.989
+ },
+ {
+  "word": "If",
+  "start": 27.51,
+  "end": 28.25,
+  "prob": 0.756
+ },
+ {
+  "word": "you",
+  "start": 28.25,
+  "end": 28.37,
+  "prob": 0.997
+ },
+ {
+  "word": "are",
+  "start": 28.37,
+  "end": 28.49,
+  "prob": 0.97
+ },
+ {
+  "word": "free",
+  "start": 28.49,
+  "end": 28.69,
+  "prob": 0.98
+ },
+ {
+  "word": "December",
+  "start": 28.69,
+  "end": 28.95,
+  "prob": 0.868
+ },
+ {
+  "word": "12th",
+  "start": 28.95,
+  "end": 29.63,
+  "prob": 0.936
+ },
+ {
+  "word": "come",
+  "start": 29.63,
+  "end": 29.85,
+  "prob": 0.534
+ },
+ {
+  "word": "through",
+  "start": 29.85,
+  "end": 30.15,
+  "prob": 0.987
+ },
+ {
+  "word": "I",
+  "start": 30.15,
+  "end": 30.41,
+  "prob": 0.403
+ },
+ {
+  "word": "would",
+  "start": 30.41,
+  "end": 30.51,
+  "prob": 0.943
+ },
+ {
+  "word": "love",
+  "start": 30.51,
+  "end": 30.63,
+  "prob": 0.995
+ },
+ {
+  "word": "to",
+  "start": 30.63,
+  "end": 30.75,
+  "prob": 0.999
+ },
+ {
+  "word": "see",
+  "start": 30.75,
+  "end": 30.91,
+  "prob": 0.999
+ },
+ {
+  "word": "you",
+  "start": 30.91,
+  "end": 31.19,
+  "prob": 0.997
+ },
+ {
+  "word": "and",
+  "start": 31.19,
+  "end": 31.55,
+  "prob": 0.975
+ },
+ {
+  "word": "create",
+  "start": 31.55,
+  "end": 31.75,
+  "prob": 0.826
+ },
+ {
+  "word": "with",
+  "start": 31.75,
+  "end": 31.89,
+  "prob": 0.999
+ },
+ {
+  "word": "you",
+  "start": 31.89,
+  "end": 32.31,
+  "prob": 0.998
+ },
+ {
+  "word": "let's",
+  "start": 32.31,
+  "end": 32.91,
+  "prob": 0.551
+ },
+ {
+  "word": "go",
+  "start": 32.91,
+  "end": 33.13,
+  "prob": 0.999
+ },
+ {
+  "word": "This",
+  "start": 37.03,
+  "end": 37.47,
+  "prob": 0.174
+ },
+ {
+  "word": "is",
+  "start": 37.47,
+  "end": 37.57,
+  "prob": 0.984
+ },
+ {
+  "word": "good",
+  "start": 37.57,
+  "end": 37.65,
+  "prob": 0.951
+ }
+]
