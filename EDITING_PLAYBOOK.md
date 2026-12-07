@@ -152,6 +152,12 @@ Default caption baseline: y≈1250. `[RULE · platform UI]`
   `[ref kai_yt_L9RJX-rQ0_E, kai_yt_LDtUDGfn4KE]`
 - **Change the environment or visual every ≤10s**, even in one-takes with no cuts.
   `[HYPOTHESIS · ref kai_DDsMDPgyzJJ]`
+- **Check every cut's in-point against the audio, not just Whisper's word times.** Whisper word
+  boundaries drift ~40ms; an in-point 0.04s early left the tail of "workshop" in and read as a
+  stutter. Look at short-window (10ms) energy and start after the previous word decays.
+  `[RULE · Kai 12/07, filmtools-workshop]`
+- **Take each line's best delivery from any take**, even a false start: the 7656 "Los Angeles!"
+  (close, pointing, sign in frame) beat the main take's walk-in. `[RULE · Kai 12/07]`
 - **Keep imperfect, human moments** ("blew out a lot of stuff, but it's okay"). They make it
   authentic. `[HYPOTHESIS · ref kai_DDsMDPgyzJJ]`
 
@@ -217,6 +223,9 @@ BetaFPV Pavo25 · TBS Tango II · Hollyland · Red Bull · Streamer Games · Pog
 ---
 
 ## Change log
+
+- **v0.6 (2026-12-07):** From Kai's notes on the Film Tools promo: check in-points against audio energy;
+  take each line's best delivery from any take.
 
 - **v0.5 (2026-11-22):** Added channel profile + stats. Proven-engine rule (all 11 shorts over 1M are FPV BTS of a place/event);
   reflective format flagged as weakest.

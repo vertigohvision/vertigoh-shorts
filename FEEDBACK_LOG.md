@@ -45,7 +45,8 @@ posted 2026-10-15 → 11-06.*
 - Format: promo / announcement talking head   Caption mode: word (A-roll) / chunk (B-roll)   Length: ~24.7s
 - Hook (first line + first frame): "Los Angeles, if you're in the area and you wanna learn how to use your pocket camera"; Kai walking in under the Film Tools sign
 - Choices I made & why: cut the doubled "best of your ability / best disposal"; punch-ins hide same-angle jumps; V2 cuts to the Burbank take right on "downtown Burbank" for a location change mid-video. Notes + B-roll plan in `projects/2026-12-07-filmtools-workshop/NOTES.md`
-- Kai's notes: (pending)
+- Kai's notes (12/07): go with V2. Stutter after "pocket camera" at 0:10. Swap "Los Angeles" for the one in IMG_7656. Start the B-roll; add Luna Ultra shots (I-LOG to Rec709 65 LUT) from the T7 SSD.
+- Changes made: cut-in in-point 12.00→12.06 (caught the tail of "workshop"); LA from 7656 1.92–2.75; 7 iPhone B-roll overlays (`edl.json` v2_broll, `scripts/broll_overlay.py`). Luna shots pending SSD access. → playbook v0.6 (2 rules)
 - Posted:
 - 7-day numbers:
 - Lesson:
