@@ -42,7 +42,8 @@
 | Codec | H.264 High, CRF 17, yuv420p, faststart | default |
 | Audio | AAC 256k / 48kHz, loudness −14 LUFS, true peak −1 dB | platform norm (the #1 short shipped at −16.3) |
 | Font | Montserrat SemiBold (Medium for long chunks) | `[RULE · Kai]` |
-| Music | Audiio.com library only | `[RULE · Kai]` |
+| Music | Audiio.com library only. Start the track where the beat drops, not at 0:00. Sit it ≥6–10 dB under the voice (`scripts/mix_music.sh`, default 12 dB plus ducking) | `[RULE · Kai, 12/09 v9 notes]` |
+| Voice processing | None: no EQ, de-noise, gate or compression on Kai's voice; loudness-normalise only. He heard the v8 chain as "very processed" | `[RULE · Kai, 12/09 v9 notes]` |
 
 **Safe zones (1080×1920):** keep text and key action out of:
 - the top ~220px (handle, search bar)
@@ -110,7 +111,9 @@ Default caption baseline: y≈1250. `[RULE · platform UI]`
 - **The setup sentence carries its own danger** ("…and then I left for a week").
   `[HYPOTHESIS · ref landon_QREHkXXokrs]`
 - **Never letterbox.** Fill 9:16 from frame 1. `[HYPOTHESIS · ref kai_yt_L9RJX-rQ0_E: half the
-  screen black at 0.0s, 6.6K views]`
+  screen black at 0.0s, 6.6K views]` Exception, mid-video only: camera sample footage (16:9 Luna
+  clips, a close-up like the Batman statue) goes in a ~1:1 box on black so the viewer sees more of
+  the frame. `[RULE · Kai, 12/09 v9 notes]`
 - Open on the **viewer's goal or a question**, then the **promise**, then an **open loop**
   ("and the crazy part?…"). That's up to 3 hooks in the first 10s. `[HYPOTHESIS · ref omgadrian]`
 - **"Everything is X… except one"** is a reusable hook-and-reveal shape for experiments and tool
@@ -159,6 +162,8 @@ Default caption baseline: y≈1250. `[RULE · platform UI]`
   `[ref WINNERS_VS_FLOPS]`
 - Re-hook every 5–8s: a new visual, a question or a reveal. Nothing static for more than about
   2.5s. `[HYPOTHESIS · Adrian Per reference]`
+- **Pace over pauses between sentences.** When one line runs into the next ("camera, and then…"), keep the gap under ~0.1s. Cut the run-on word; don't pad with room tone. This reverses v0.9's "give the last word a breath". `[RULE · Kai, 12/09 v9 notes]`
+- **Name a pair of brands with both logos, stacked.** The first pops on its word; "& <second>" pops on its word below it; both hold to the cut. `[RULE · Kai, 12/09 v9 notes]`
 - Cut every breath, filler word and false start, but keep a natural rhythm. Don't jump-cut so
   hard the speech sounds robotic. `[HYPOTHESIS]`
 - Target length 20–45s; go longer only if retention data supports it. `[HYPOTHESIS]` Exception:
@@ -242,6 +247,11 @@ BetaFPV Pavo25 · TBS Tango II · Hollyland · Red Bull · Streamer Games · Pog
 ---
 
 ## Change log
+
+- **v1.0 (2026-12-09):** Kai's v9 notes: no voice processing; music starts at the beat drop, ≥6–10 dB
+  under the voice; 1:1 box on black for camera sample footage (exception to "never letterbox");
+  stacked brand logos that hold together; tight sentence joins (replaces the v0.9 breath); end card
+  with a logo lockup on top and larger lines.
 
 - **v0.9 (2026-12-09):** 1-word static captions, soft shadow, real punctuation, logos for brand names,
   snap zoom on the opening line, give the last word of a line a breath before a cut.

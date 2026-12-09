@@ -1,0 +1,177 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat SemiBold,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,0.8,0,5,120,160,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:00.88,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}{\fnMontserrat ExtraBold}LOS ANGELES{\fnMontserrat SemiBold}!
+Dialogue: 0,0:00:00.88,0:00:01.10,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}if
+Dialogue: 0,0:00:01.10,0:00:01.22,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}you're
+Dialogue: 0,0:00:01.22,0:00:01.32,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}in
+Dialogue: 0,0:00:01.32,0:00:01.46,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}the
+Dialogue: 0,0:00:01.46,0:00:01.76,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}area
+Dialogue: 0,0:00:01.76,0:00:01.94,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}and
+Dialogue: 0,0:00:01.94,0:00:02.06,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}you
+Dialogue: 0,0:00:02.06,0:00:02.20,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}wanna
+Dialogue: 0,0:00:02.20,0:00:02.38,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}learn
+Dialogue: 0,0:00:02.38,0:00:02.50,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}how
+Dialogue: 0,0:00:02.50,0:00:02.62,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}to
+Dialogue: 0,0:00:02.62,0:00:02.78,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}use
+Dialogue: 0,0:00:02.78,0:00:03.00,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}your
+Dialogue: 0,0:00:03.00,0:00:03.28,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}pocket
+Dialogue: 0,0:00:03.28,0:00:03.81,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}camera,
+Dialogue: 0,0:00:03.81,0:00:04.09,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}I'm
+Dialogue: 0,0:00:04.09,0:00:04.39,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}partnering
+Dialogue: 0,0:00:04.39,0:00:04.63,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}with
+Dialogue: 0,0:00:06.37,0:00:06.43,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}to
+Dialogue: 0,0:00:06.43,0:00:06.59,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}throw
+Dialogue: 0,0:00:06.59,0:00:06.81,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}a
+Dialogue: 0,0:00:06.81,0:00:07.17,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}free
+Dialogue: 0,0:00:07.17,0:00:07.86,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}workshop.
+Dialogue: 0,0:00:07.86,0:00:07.96,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}We're
+Dialogue: 0,0:00:07.96,0:00:08.04,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}gonna
+Dialogue: 0,0:00:08.04,0:00:08.18,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}go
+Dialogue: 0,0:00:08.18,0:00:08.38,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}over
+Dialogue: 0,0:00:08.38,0:00:08.64,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}30
+Dialogue: 0,0:00:08.64,0:00:08.88,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}minutes
+Dialogue: 0,0:00:08.88,0:00:09.02,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}of
+Dialogue: 0,0:00:09.02,0:00:09.12,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}how
+Dialogue: 0,0:00:09.12,0:00:09.26,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}to
+Dialogue: 0,0:00:09.26,0:00:09.48,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}use
+Dialogue: 0,0:00:09.48,0:00:09.74,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}the
+Dialogue: 0,0:00:09.74,0:00:09.88,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}pocket
+Dialogue: 0,0:00:09.88,0:00:10.20,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}camera,
+Dialogue: 0,0:00:10.20,0:00:10.53,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}and
+Dialogue: 0,0:00:10.53,0:00:10.67,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}then
+Dialogue: 0,0:00:10.67,0:00:10.91,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}walk
+Dialogue: 0,0:00:10.91,0:00:11.13,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}you
+Dialogue: 0,0:00:11.13,0:00:11.51,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}around
+Dialogue: 0,0:00:11.51,0:00:12.13,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}beautiful
+Dialogue: 0,0:00:12.13,0:00:12.61,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}{\fnMontserrat ExtraBold}downtown{\fnMontserrat SemiBold}
+Dialogue: 0,0:00:12.61,0:00:13.10,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}{\fnMontserrat ExtraBold}Burbank{\fnMontserrat SemiBold}
+Dialogue: 0,0:00:13.10,0:00:13.57,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}to
+Dialogue: 0,0:00:13.57,0:00:14.11,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}actually
+Dialogue: 0,0:00:14.11,0:00:14.59,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}film
+Dialogue: 0,0:00:14.59,0:00:15.05,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}on
+Dialogue: 0,0:00:15.05,0:00:15.19,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}the
+Dialogue: 0,0:00:15.19,0:00:15.53,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}ground,
+Dialogue: 0,0:00:15.53,0:00:15.79,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}where
+Dialogue: 0,0:00:15.79,0:00:15.93,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}we
+Dialogue: 0,0:00:15.93,0:00:16.11,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}can
+Dialogue: 0,0:00:16.11,0:00:16.31,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}lend
+Dialogue: 0,0:00:16.31,0:00:16.55,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}out
+Dialogue: 0,0:00:16.55,0:00:16.77,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}and
+Dialogue: 0,0:00:16.77,0:00:16.89,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}let
+Dialogue: 0,0:00:16.89,0:00:17.03,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}you
+Dialogue: 0,0:00:17.03,0:00:17.49,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}use
+Dialogue: 0,0:00:17.49,0:00:18.07,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}your
+Dialogue: 0,0:00:18.59,0:00:19.05,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}{\fnMontserrat ExtraBold}Luna Ultra{\fnMontserrat SemiBold}
+Dialogue: 0,0:00:19.05,0:00:19.49,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}or
+Dialogue: 0,0:00:19.49,0:00:19.85,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}a
+Dialogue: 0,0:00:19.85,0:00:20.23,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}borrowed
+Dialogue: 0,0:00:20.23,0:00:20.56,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}one.
+Dialogue: 0,0:00:20.56,0:00:20.78,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}Come
+Dialogue: 0,0:00:20.78,0:00:21.02,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}through,
+Dialogue: 0,0:00:21.02,0:00:21.18,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}it's
+Dialogue: 0,0:00:21.18,0:00:21.26,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}gonna
+Dialogue: 0,0:00:21.26,0:00:21.38,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}be
+Dialogue: 0,0:00:21.38,0:00:21.50,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}a
+Dialogue: 0,0:00:21.50,0:00:21.60,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}lot
+Dialogue: 0,0:00:21.60,0:00:21.72,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}of
+Dialogue: 0,0:00:21.72,0:00:22.22,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}fun.
+Dialogue: 0,0:00:22.22,0:00:22.42,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}I'll
+Dialogue: 0,0:00:22.42,0:00:22.54,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}see
+Dialogue: 0,0:00:22.54,0:00:22.72,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}you
+Dialogue: 0,0:00:22.72,0:00:22.88,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}on
+Dialogue: 0,0:00:22.88,0:00:24.12,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}{\fnMontserrat ExtraBold}December 12th{\fnMontserrat SemiBold}.
+Dialogue: 0,0:00:24.12,0:00:24.56,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}Let's
+Dialogue: 0,0:00:24.56,0:00:25.11,Cap,,0,0,0,,{\pos(540,1125)}{\bord9\blur12\shad0\1c&H000000&\3c&H000000&\1a&H50&\3a&H60&}go!
+Dialogue: 1,0:00:00.05,0:00:00.88,Cap,,0,0,0,,{\pos(540,1120)}{\fnMontserrat ExtraBold}LOS ANGELES{\fnMontserrat SemiBold}!
+Dialogue: 1,0:00:00.88,0:00:01.10,Cap,,0,0,0,,{\pos(540,1120)}if
+Dialogue: 1,0:00:01.10,0:00:01.22,Cap,,0,0,0,,{\pos(540,1120)}you're
+Dialogue: 1,0:00:01.22,0:00:01.32,Cap,,0,0,0,,{\pos(540,1120)}in
+Dialogue: 1,0:00:01.32,0:00:01.46,Cap,,0,0,0,,{\pos(540,1120)}the
+Dialogue: 1,0:00:01.46,0:00:01.76,Cap,,0,0,0,,{\pos(540,1120)}area
+Dialogue: 1,0:00:01.76,0:00:01.94,Cap,,0,0,0,,{\pos(540,1120)}and
+Dialogue: 1,0:00:01.94,0:00:02.06,Cap,,0,0,0,,{\pos(540,1120)}you
+Dialogue: 1,0:00:02.06,0:00:02.20,Cap,,0,0,0,,{\pos(540,1120)}wanna
+Dialogue: 1,0:00:02.20,0:00:02.38,Cap,,0,0,0,,{\pos(540,1120)}learn
+Dialogue: 1,0:00:02.38,0:00:02.50,Cap,,0,0,0,,{\pos(540,1120)}how
+Dialogue: 1,0:00:02.50,0:00:02.62,Cap,,0,0,0,,{\pos(540,1120)}to
+Dialogue: 1,0:00:02.62,0:00:02.78,Cap,,0,0,0,,{\pos(540,1120)}use
+Dialogue: 1,0:00:02.78,0:00:03.00,Cap,,0,0,0,,{\pos(540,1120)}your
+Dialogue: 1,0:00:03.00,0:00:03.28,Cap,,0,0,0,,{\pos(540,1120)}pocket
+Dialogue: 1,0:00:03.28,0:00:03.81,Cap,,0,0,0,,{\pos(540,1120)}camera,
+Dialogue: 1,0:00:03.81,0:00:04.09,Cap,,0,0,0,,{\pos(540,1120)}I'm
+Dialogue: 1,0:00:04.09,0:00:04.39,Cap,,0,0,0,,{\pos(540,1120)}partnering
+Dialogue: 1,0:00:04.39,0:00:04.63,Cap,,0,0,0,,{\pos(540,1120)}with
+Dialogue: 1,0:00:06.37,0:00:06.43,Cap,,0,0,0,,{\pos(540,1120)}to
+Dialogue: 1,0:00:06.43,0:00:06.59,Cap,,0,0,0,,{\pos(540,1120)}throw
+Dialogue: 1,0:00:06.59,0:00:06.81,Cap,,0,0,0,,{\pos(540,1120)}a
+Dialogue: 1,0:00:06.81,0:00:07.17,Cap,,0,0,0,,{\pos(540,1120)}free
+Dialogue: 1,0:00:07.17,0:00:07.86,Cap,,0,0,0,,{\pos(540,1120)}workshop.
+Dialogue: 1,0:00:07.86,0:00:07.96,Cap,,0,0,0,,{\pos(540,1120)}We're
+Dialogue: 1,0:00:07.96,0:00:08.04,Cap,,0,0,0,,{\pos(540,1120)}gonna
+Dialogue: 1,0:00:08.04,0:00:08.18,Cap,,0,0,0,,{\pos(540,1120)}go
+Dialogue: 1,0:00:08.18,0:00:08.38,Cap,,0,0,0,,{\pos(540,1120)}over
+Dialogue: 1,0:00:08.38,0:00:08.64,Cap,,0,0,0,,{\pos(540,1120)}30
+Dialogue: 1,0:00:08.64,0:00:08.88,Cap,,0,0,0,,{\pos(540,1120)}minutes
+Dialogue: 1,0:00:08.88,0:00:09.02,Cap,,0,0,0,,{\pos(540,1120)}of
+Dialogue: 1,0:00:09.02,0:00:09.12,Cap,,0,0,0,,{\pos(540,1120)}how
+Dialogue: 1,0:00:09.12,0:00:09.26,Cap,,0,0,0,,{\pos(540,1120)}to
+Dialogue: 1,0:00:09.26,0:00:09.48,Cap,,0,0,0,,{\pos(540,1120)}use
+Dialogue: 1,0:00:09.48,0:00:09.74,Cap,,0,0,0,,{\pos(540,1120)}the
+Dialogue: 1,0:00:09.74,0:00:09.88,Cap,,0,0,0,,{\pos(540,1120)}pocket
+Dialogue: 1,0:00:09.88,0:00:10.20,Cap,,0,0,0,,{\pos(540,1120)}camera,
+Dialogue: 1,0:00:10.20,0:00:10.53,Cap,,0,0,0,,{\pos(540,1120)}and
+Dialogue: 1,0:00:10.53,0:00:10.67,Cap,,0,0,0,,{\pos(540,1120)}then
+Dialogue: 1,0:00:10.67,0:00:10.91,Cap,,0,0,0,,{\pos(540,1120)}walk
+Dialogue: 1,0:00:10.91,0:00:11.13,Cap,,0,0,0,,{\pos(540,1120)}you
+Dialogue: 1,0:00:11.13,0:00:11.51,Cap,,0,0,0,,{\pos(540,1120)}around
+Dialogue: 1,0:00:11.51,0:00:12.13,Cap,,0,0,0,,{\pos(540,1120)}beautiful
+Dialogue: 1,0:00:12.13,0:00:12.61,Cap,,0,0,0,,{\pos(540,1120)}{\fnMontserrat ExtraBold}downtown{\fnMontserrat SemiBold}
+Dialogue: 1,0:00:12.61,0:00:13.10,Cap,,0,0,0,,{\pos(540,1120)}{\fnMontserrat ExtraBold}Burbank{\fnMontserrat SemiBold}
+Dialogue: 1,0:00:13.10,0:00:13.57,Cap,,0,0,0,,{\pos(540,1120)}to
+Dialogue: 1,0:00:13.57,0:00:14.11,Cap,,0,0,0,,{\pos(540,1120)}actually
+Dialogue: 1,0:00:14.11,0:00:14.59,Cap,,0,0,0,,{\pos(540,1120)}film
+Dialogue: 1,0:00:14.59,0:00:15.05,Cap,,0,0,0,,{\pos(540,1120)}on
+Dialogue: 1,0:00:15.05,0:00:15.19,Cap,,0,0,0,,{\pos(540,1120)}the
+Dialogue: 1,0:00:15.19,0:00:15.53,Cap,,0,0,0,,{\pos(540,1120)}ground,
+Dialogue: 1,0:00:15.53,0:00:15.79,Cap,,0,0,0,,{\pos(540,1120)}where
+Dialogue: 1,0:00:15.79,0:00:15.93,Cap,,0,0,0,,{\pos(540,1120)}we
+Dialogue: 1,0:00:15.93,0:00:16.11,Cap,,0,0,0,,{\pos(540,1120)}can
+Dialogue: 1,0:00:16.11,0:00:16.31,Cap,,0,0,0,,{\pos(540,1120)}lend
+Dialogue: 1,0:00:16.31,0:00:16.55,Cap,,0,0,0,,{\pos(540,1120)}out
+Dialogue: 1,0:00:16.55,0:00:16.77,Cap,,0,0,0,,{\pos(540,1120)}and
+Dialogue: 1,0:00:16.77,0:00:16.89,Cap,,0,0,0,,{\pos(540,1120)}let
+Dialogue: 1,0:00:16.89,0:00:17.03,Cap,,0,0,0,,{\pos(540,1120)}you
+Dialogue: 1,0:00:17.03,0:00:17.49,Cap,,0,0,0,,{\pos(540,1120)}use
+Dialogue: 1,0:00:17.49,0:00:18.07,Cap,,0,0,0,,{\pos(540,1120)}your
+Dialogue: 1,0:00:18.59,0:00:19.05,Cap,,0,0,0,,{\pos(540,1120)}{\fnMontserrat ExtraBold}Luna Ultra{\fnMontserrat SemiBold}
+Dialogue: 1,0:00:19.05,0:00:19.49,Cap,,0,0,0,,{\pos(540,1120)}or
+Dialogue: 1,0:00:19.49,0:00:19.85,Cap,,0,0,0,,{\pos(540,1120)}a
+Dialogue: 1,0:00:19.85,0:00:20.23,Cap,,0,0,0,,{\pos(540,1120)}borrowed
+Dialogue: 1,0:00:20.23,0:00:20.56,Cap,,0,0,0,,{\pos(540,1120)}one.
+Dialogue: 1,0:00:20.56,0:00:20.78,Cap,,0,0,0,,{\pos(540,1120)}Come
+Dialogue: 1,0:00:20.78,0:00:21.02,Cap,,0,0,0,,{\pos(540,1120)}through,
+Dialogue: 1,0:00:21.02,0:00:21.18,Cap,,0,0,0,,{\pos(540,1120)}it's
+Dialogue: 1,0:00:21.18,0:00:21.26,Cap,,0,0,0,,{\pos(540,1120)}gonna
+Dialogue: 1,0:00:21.26,0:00:21.38,Cap,,0,0,0,,{\pos(540,1120)}be
+Dialogue: 1,0:00:21.38,0:00:21.50,Cap,,0,0,0,,{\pos(540,1120)}a
+Dialogue: 1,0:00:21.50,0:00:21.60,Cap,,0,0,0,,{\pos(540,1120)}lot
+Dialogue: 1,0:00:21.60,0:00:21.72,Cap,,0,0,0,,{\pos(540,1120)}of
+Dialogue: 1,0:00:21.72,0:00:22.22,Cap,,0,0,0,,{\pos(540,1120)}fun.
+Dialogue: 1,0:00:22.22,0:00:22.42,Cap,,0,0,0,,{\pos(540,1120)}I'll
+Dialogue: 1,0:00:22.42,0:00:22.54,Cap,,0,0,0,,{\pos(540,1120)}see
+Dialogue: 1,0:00:22.54,0:00:22.72,Cap,,0,0,0,,{\pos(540,1120)}you
+Dialogue: 1,0:00:22.72,0:00:22.88,Cap,,0,0,0,,{\pos(540,1120)}on
+Dialogue: 1,0:00:22.88,0:00:24.12,Cap,,0,0,0,,{\pos(540,1120)}{\fnMontserrat ExtraBold}December 12th{\fnMontserrat SemiBold}.
+Dialogue: 1,0:00:24.12,0:00:24.56,Cap,,0,0,0,,{\pos(540,1120)}Let's
+Dialogue: 1,0:00:24.56,0:00:25.11,Cap,,0,0,0,,{\pos(540,1120)}go!

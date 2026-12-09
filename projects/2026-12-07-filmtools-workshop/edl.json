@@ -1,478 +1,669 @@
 {
-  "_note": "Times in seconds on the original files from Frame.io > 00 PHONE INBOX. zoom = punch-in factor (1.0 = full frame) to hide same-angle jump cuts.",
-  "sources": {
-    "A": "IMG_7657.mov  (Film Tools sign, full clean take)",
-    "B": "IMG_7654.mov  (downtown Burbank street, partial take)",
-    "C": "IMG_7656.mov  (Film Tools sign, false start; clean 'Los Angeles!' at 1.92-2.75)"
+ "_note": "Times in seconds on the original files from Frame.io > 00 PHONE INBOX. zoom = punch-in factor (1.0 = full frame) to hide same-angle jump cuts.",
+ "sources": {
+  "A": "IMG_7657.mov  (Film Tools sign, full clean take)",
+  "B": "IMG_7654.mov  (downtown Burbank street, partial take)",
+  "C": "IMG_7656.mov  (Film Tools sign, false start; clean 'Los Angeles!' at 1.92-2.75)"
+ },
+ "v1_single_take": [
+  {
+   "src": "A",
+   "in": 1.8,
+   "out": 2.55,
+   "zoom": 1.0,
+   "text": "Los Angeles,"
   },
-  "v1_single_take": [
-    {
-      "src": "A",
-      "in": 1.8,
-      "out": 2.55,
-      "zoom": 1.0,
-      "text": "Los Angeles,"
-    },
-    {
-      "src": "A",
-      "in": 2.95,
-      "out": 5.78,
-      "zoom": 1.0,
-      "text": "if you're in the area and you wanna learn how to use your pocket camera"
-    },
-    {
-      "src": "A",
-      "in": 7.06,
-      "out": 11.1,
-      "zoom": 1.12,
-      "text": "I'm partnering with Insta360 and Film Tools to throw a free workshop."
-    },
-    {
-      "src": "A",
-      "in": 11.42,
-      "out": 13.76,
-      "zoom": 1.0,
-      "text": "We're gonna go over 30 minutes of how to use the pocket camera"
-    },
-    {
-      "src": "A",
-      "in": 14.88,
-      "out": 17.72,
-      "zoom": 1.12,
-      "text": "and then we're gonna go to beautiful downtown Burbank"
-    },
-    {
-      "src": "A",
-      "in": 17.72,
-      "out": 25.15,
-      "zoom": 1.12,
-      "text": "to actually film on the ground where we can lend out and let you use your Insta360 Luna Ultra or a borrowed one."
-    },
-    {
-      "src": "A",
-      "in": 25.42,
-      "out": 29.75,
-      "zoom": 1.0,
-      "text": "Come through, it's gonna be a lot of fun. I'll see you on December 12th. Let's go."
-    }
-  ],
-  "v2_burbank_cutin": [
-    {
-      "src": "C",
-      "in": 1.92,
-      "out": 2.75,
-      "zoom": 1.0,
-      "text": "Los Angeles!"
-    },
-    {
-      "src": "A",
-      "in": 2.95,
-      "out": 5.92,
-      "zoom": 1.0,
-      "text": "if you're in the area and you wanna learn how to use your pocket camera"
-    },
-    {
-      "src": "A",
-      "in": 7.06,
-      "out": 11.1,
-      "zoom": 1.12,
-      "text": "I'm partnering with Insta360 and Film Tools to throw a free workshop."
-    },
-    {
-      "src": "A",
-      "in": 11.42,
-      "out": 13.76,
-      "zoom": 1.0,
-      "text": "We're gonna go over 30 minutes of how to use the pocket camera"
-    },
-    {
-      "src": "B",
-      "in": 12.06,
-      "out": 14.95,
-      "zoom": 1.0,
-      "text": "and then walk you around beautiful downtown Burbank"
-    },
-    {
-      "src": "A",
-      "in": 17.72,
-      "out": 25.15,
-      "zoom": 1.12,
-      "text": "to actually film on the ground where we can lend out and let you use your Insta360 Luna Ultra or a borrowed one."
-    },
-    {
-      "src": "A",
-      "in": 25.42,
-      "out": 32.45,
-      "zoom": 1.0,
-      "text": "Come through, it's gonna be a lot of fun. I'll see you on December 12th. Let's go. [holds on the jump]"
-    }
-  ],
-  "_v2_changes": "2026-12-07 Kai: 'Los Angeles' from IMG_7656; cut-in in-point 12.00->12.06 to remove stutter. 12/09 Kai: 'camera' out 5.78->5.92; end held to 32.45 for the jump.",
-  "v2_broll": {
-    "_note": "Overlays on the v2_burbank_cutin timeline (output seconds). Video only; A-roll audio continues. src = file in raw dir, in = source in-point. Luna Ultra (I-LOG -> Rec709 LUT) shots to be swapped in from the T7 SSD.",
-    "items": [
-      {
-        "at": 2.3,
-        "to": 3.8,
-        "src": "IMG_7647.mov",
-        "in": 1.5,
-        "why": "'use your pocket camera': Kai filming on a crosswalk (moved from 0.8s, Kai 12/09)"
-      },
-      {
-        "at": 4.533333333333333,
-        "to": 6.233333333333333,
-        "src": "IMG_7650.mov",
-        "in": 2.0,
-        "why": "'Insta360 and Film Tools': POV Luna Ultra, live screen"
-      },
-      {
-        "at": 7.833333333333333,
-        "to": 10.166666666666666,
-        "src": "IMG_7631.mov",
-        "in": 0.5,
-        "why": "'30 minutes of how to use the pocket camera': Kai framing the tripod shot, face visible (swapped in from 15s, Kai 12/09)"
-      },
-      {
-        "at": 12.0667,
-        "to": 13.0667,
-        "src": "../luna/LunaV1.mp4",
-        "in": 4.3,
-        "why": "LUNA (s65 LUT): AMC/IMAX low angle on 'downtown Burbank'"
-      },
-      {
-        "at": 13.0667,
-        "to": 14.4,
-        "src": "IMG_7643.mov",
-        "in": 1.0,
-        "why": "iPhone BTS: Kai filming the Batman statue, 'to actually film'"
-      },
-      {
-        "at": 14.4,
-        "to": 15.5333,
-        "src": "../luna/LunaV1.mp4",
-        "in": 8.0,
-        "why": "LUNA result: Batman push-in, 'on the ground' (BTS -> result pair)"
-      },
-      {
-        "at": 15.533333333333333,
-        "to": 17.433333333333334,
-        "src": "IMG_7629.mov",
-        "in": 0.3,
-        "why": "'where we can lend out and let you use': hands mounting the camera (swapped from 7s, Kai 12/09)"
-      },
-      {
-        "at": 17.433333333333334,
-        "to": 19.033333333333335,
-        "src": "IMG_7651.mov",
-        "in": 0.5,
-        "why": "'your Insta360 Luna Ultra': POV product shot"
-      },
-      {
-        "at": 21.0,
-        "to": 22.2,
-        "src": "../luna/LunaV1.mp4",
-        "in": 23.8,
-        "why": "LUNA: walk-and-talk ending on a smile, 'it's gonna be a lot of fun'"
-      }
-    ],
-    "_luna_source": "Luna shots come from Frame.io '04 DRAFT EXPORTS/Luna Ultra Workshop Announcement V1.mp4' (Mac session cut from T7 '261207 Luna Ultra x Film Tools Workshop/01 - FOOTAGE', s65 LUT applied, 23.976fps). Saved in scratch as luna/LunaV1.mp4."
+  {
+   "src": "A",
+   "in": 2.95,
+   "out": 5.78,
+   "zoom": 1.0,
+   "text": "if you're in the area and you wanna learn how to use your pocket camera"
   },
-  "v7": [
-    {
-      "src": "C",
-      "in": 1.92,
-      "out": 2.75,
-      "zoom": 1.0,
-      "text": "LOS ANGELES! [snap zoom to face, Kai 12/09]",
-      "punch": {
-        "z": [
-          [
-            0.03,
-            1.0
-          ],
-          [
-            0.17,
-            1.7
-          ],
-          [
-            0.83,
-            1.8
-          ]
-        ],
-        "c": [
-          [
-            0,
-            510,
-            795
-          ],
-          [
-            0.25,
-            585,
-            800
-          ],
-          [
-            0.5,
-            640,
-            860
-          ],
-          [
-            0.83,
-            620,
-            830
-          ]
-        ],
-        "fy": 0.4
-      }
-    },
-    {
-      "src": "A",
-      "in": 2.95,
-      "out": 5.92,
-      "zoom": 1.0,
-      "text": "if you're in the area and you wanna learn how to use your pocket camera"
-    },
-    {
-      "src": "A",
-      "in": 7.06,
-      "out": 11.1,
-      "zoom": 1.12,
-      "text": "I'm partnering with Insta360 and Film Tools to throw a free workshop."
-    },
-    {
-      "src": "A",
-      "in": 11.42,
-      "out": 13.96,
-      "zoom": 1.0,
-      "text": "We're gonna go over 30 minutes of how to use the pocket camera [+0.2s breath of room tone after 'camera' (the 'to' is muted), Kai 12/09]",
-      "mute_at": 13.77,
-      "tone_in": 0.95
-    },
-    {
-      "src": "B",
-      "in": 12.06,
-      "out": 14.95,
-      "zoom": 1.0,
-      "text": "and then walk you around beautiful downtown Burbank"
-    },
-    {
-      "src": "A",
-      "in": 17.72,
-      "out": 25.15,
-      "zoom": 1.12,
-      "text": "to actually film on the ground where we can lend out and let you use your Insta360 Luna Ultra or a borrowed one."
-    },
-    {
-      "src": "A",
-      "in": 25.42,
-      "out": 32.45,
-      "zoom": 1.0,
-      "text": "Come through, it's gonna be a lot of fun. I'll see you on December 12th. Let's go. [holds on the jump]"
-    }
-  ],
-  "v7_broll": {
-    "_note": "v7 timeline (A-roll +0.2s after 10.17s for the breath).",
-    "items": [
-      {
-        "at": 2.3,
-        "to": 3.8,
-        "src": "IMG_7631.mov",
-        "in": 0.5,
-        "why": "'learn how to use your pocket camera': hands on the camera (moved from 7.8s, Kai 12/09). Example frames from Kai may go here."
-      },
-      {
-        "at": 4.533333333333333,
-        "to": 6.233333333333333,
-        "src": "IMG_7651.mov",
-        "in": 0.5,
-        "why": "'Insta360 and Film Tools': Luna unfolds and powers on, pans the street (moved from 17s, Kai 12/09)"
-      },
-      {
-        "at": 7.833333333333333,
-        "to": 10.366666666666665,
-        "src": "IMG_7650.mov",
-        "in": 2.0,
-        "why": "'30 minutes of how to use the pocket camera': POV live screen; also covers the breath after 'camera'"
-      },
-      {
-        "at": 12.2667,
-        "to": 13.2667,
-        "src": "../luna/LunaV1.mp4",
-        "in": 4.3,
-        "why": "LUNA: AMC/IMAX on 'downtown Burbank'"
-      },
-      {
-        "at": 13.2667,
-        "to": 14.6,
-        "src": "IMG_7643.mov",
-        "in": 1.0,
-        "why": "iPhone BTS: filming the Batman statue"
-      },
-      {
-        "at": 14.6,
-        "to": 15.7333,
-        "src": "../luna/LunaV1.mp4",
-        "in": 8.0,
-        "zoom": 1.5,
-        "track": [
-          [
-            0,
-            0.398
-          ],
-          [
-            1.2,
-            0.315
-          ]
-        ],
-        "ty": 0.42,
-        "grade": "eq=gamma=0.82:brightness=-0.02:contrast=1.06:saturation=0.95,vignette=PI/5",
-        "why": "LUNA Batman push-in: head held centre (tracking crop), darker grade (Kai 12/09)"
-      },
-      {
-        "at": 15.733333333333333,
-        "to": 17.633333333333333,
-        "src": "IMG_7629.mov",
-        "in": 0.3,
-        "why": "'lend out and let you use': hands mounting the camera"
-      },
-      {
-        "at": 17.633333333333333,
-        "to": 19.233333333333334,
-        "src": "IMG_7647.mov",
-        "in": 1.5,
-        "why": "'your Insta360 Luna Ultra': Kai filming on the crosswalk (moved from 2s, Kai 12/09)"
-      },
-      {
-        "at": 21.2,
-        "to": 22.4,
-        "src": "../luna/LunaV1.mp4",
-        "in": 23.45,
-        "fit": 0.86,
-        "why": "LUNA smile: earlier in-point with both faces in frame, zoomed out in black bars (Kai 12/09)"
-      }
-    ]
+  {
+   "src": "A",
+   "in": 7.06,
+   "out": 11.1,
+   "zoom": 1.12,
+   "text": "I'm partnering with Insta360 and Film Tools to throw a free workshop."
   },
-  "v8_broll": {
-    "_note": "v7 timeline. Kai's Luna example clips (I-LOG, hand grade: no LUT file here) flash on 'use your pocket camera'.",
-    "items": [
-      {
-        "at": 1.7666666666666666,
-        "to": 2.6,
-        "src": "IMG_7631.mov",
-        "in": 0.5,
-        "why": "'and you wanna learn how': hands on the camera"
-      },
-      {
-        "at": 2.6,
-        "to": 3.066666666666667,
-        "src": "../new/2cfc6e4c-VID_20261002_114209_026_trim.mp4",
-        "in": 0.3,
-        "grade": "curves=all='0/0 0.15/0.06 0.5/0.5 0.85/0.94 1/1',eq=saturation=1.45:gamma=0.95",
-        "track": [
-          [
-            0,
-            0.5
-          ]
-        ],
-        "why": "Luna example (Kai 12/09): street stall"
-      },
-      {
-        "at": 3.066666666666667,
-        "to": 3.466666666666667,
-        "src": "../new/54e9960e-VID_20261002_120128_038_trim.mp4",
-        "in": 0.4,
-        "grade": "curves=all='0/0 0.15/0.06 0.5/0.5 0.85/0.94 1/1',eq=saturation=1.45:gamma=0.95",
-        "track": [
-          [
-            0,
-            0.55
-          ]
-        ],
-        "why": "Luna example: diners at the table"
-      },
-      {
-        "at": 3.466666666666667,
-        "to": 3.8,
-        "src": "../new/5f6c75ea-VID_20260930_211547_333_trim.mp4",
-        "in": 0.4,
-        "grade": "curves=all='0/0 0.15/0.06 0.5/0.5 0.85/0.94 1/1',eq=saturation=1.4:gamma=1.14,colorbalance=rs=-0.08:bs=0.10:rm=0.03:gm=-0.05:rh=0.05:gh=-0.04:bh=-0.02",
-        "track": [
-          [
-            0,
-            0.37
-          ]
-        ],
-        "why": "Luna example: night ride, 'camera' \u2014 less yellow, teal shadows / orange skin (Kai 12/09)"
-      },
-      {
-        "at": 4.533333333333333,
-        "to": 6.233333333333333,
-        "src": "IMG_7651.mov",
-        "in": 0.5,
-        "why": "'Insta360 and Film Tools': Luna unfolds and powers on, pans the street (moved from 17s, Kai 12/09)"
-      },
-      {
-        "at": 7.833333333333333,
-        "to": 10.366666666666665,
-        "src": "IMG_7650.mov",
-        "in": 2.0,
-        "why": "'30 minutes of how to use the pocket camera': POV live screen; also covers the breath after 'camera'"
-      },
-      {
-        "at": 12.2667,
-        "to": 13.2667,
-        "src": "../luna/LunaV1.mp4",
-        "in": 4.3,
-        "why": "LUNA: AMC/IMAX on 'downtown Burbank'"
-      },
-      {
-        "at": 13.2667,
-        "to": 14.6,
-        "src": "IMG_7643.mov",
-        "in": 1.0,
-        "why": "iPhone BTS: filming the Batman statue"
-      },
-      {
-        "at": 14.6,
-        "to": 15.7333,
-        "src": "../luna/LunaV1.mp4",
-        "in": 8.0,
-        "zoom": 1.5,
-        "track": [
-          [
-            0,
-            0.398
-          ],
-          [
-            1.2,
-            0.315
-          ]
-        ],
-        "ty": 0.42,
-        "grade": "eq=gamma=0.82:brightness=-0.02:contrast=1.06:saturation=0.95,vignette=PI/5",
-        "why": "LUNA Batman push-in: head held centre (tracking crop), darker grade (Kai 12/09)"
-      },
-      {
-        "at": 15.733333333333333,
-        "to": 17.633333333333333,
-        "src": "IMG_7629.mov",
-        "in": 0.3,
-        "why": "'lend out and let you use': hands mounting the camera"
-      },
-      {
-        "at": 17.633333333333333,
-        "to": 19.233333333333334,
-        "src": "IMG_7647.mov",
-        "in": 1.5,
-        "why": "'your Insta360 Luna Ultra': Kai filming on the crosswalk (moved from 2s, Kai 12/09)"
-      },
-      {
-        "at": 21.2,
-        "to": 22.4,
-        "src": "../luna/LunaV1.mp4",
-        "in": 23.45,
-        "fit": 0.86,
-        "why": "LUNA smile: earlier in-point with both faces in frame, zoomed out in black bars (Kai 12/09)"
-      }
-    ]
+  {
+   "src": "A",
+   "in": 11.42,
+   "out": 13.76,
+   "zoom": 1.0,
+   "text": "We're gonna go over 30 minutes of how to use the pocket camera"
+  },
+  {
+   "src": "A",
+   "in": 14.88,
+   "out": 17.72,
+   "zoom": 1.12,
+   "text": "and then we're gonna go to beautiful downtown Burbank"
+  },
+  {
+   "src": "A",
+   "in": 17.72,
+   "out": 25.15,
+   "zoom": 1.12,
+   "text": "to actually film on the ground where we can lend out and let you use your Insta360 Luna Ultra or a borrowed one."
+  },
+  {
+   "src": "A",
+   "in": 25.42,
+   "out": 29.75,
+   "zoom": 1.0,
+   "text": "Come through, it's gonna be a lot of fun. I'll see you on December 12th. Let's go."
   }
+ ],
+ "v2_burbank_cutin": [
+  {
+   "src": "C",
+   "in": 1.92,
+   "out": 2.75,
+   "zoom": 1.0,
+   "text": "Los Angeles!"
+  },
+  {
+   "src": "A",
+   "in": 2.95,
+   "out": 5.92,
+   "zoom": 1.0,
+   "text": "if you're in the area and you wanna learn how to use your pocket camera"
+  },
+  {
+   "src": "A",
+   "in": 7.06,
+   "out": 11.1,
+   "zoom": 1.12,
+   "text": "I'm partnering with Insta360 and Film Tools to throw a free workshop."
+  },
+  {
+   "src": "A",
+   "in": 11.42,
+   "out": 13.76,
+   "zoom": 1.0,
+   "text": "We're gonna go over 30 minutes of how to use the pocket camera"
+  },
+  {
+   "src": "B",
+   "in": 12.06,
+   "out": 14.95,
+   "zoom": 1.0,
+   "text": "and then walk you around beautiful downtown Burbank"
+  },
+  {
+   "src": "A",
+   "in": 17.72,
+   "out": 25.15,
+   "zoom": 1.12,
+   "text": "to actually film on the ground where we can lend out and let you use your Insta360 Luna Ultra or a borrowed one."
+  },
+  {
+   "src": "A",
+   "in": 25.42,
+   "out": 32.45,
+   "zoom": 1.0,
+   "text": "Come through, it's gonna be a lot of fun. I'll see you on December 12th. Let's go. [holds on the jump]"
+  }
+ ],
+ "_v2_changes": "2026-12-07 Kai: 'Los Angeles' from IMG_7656; cut-in in-point 12.00->12.06 to remove stutter. 12/09 Kai: 'camera' out 5.78->5.92; end held to 32.45 for the jump.",
+ "v2_broll": {
+  "_note": "Overlays on the v2_burbank_cutin timeline (output seconds). Video only; A-roll audio continues. src = file in raw dir, in = source in-point. Luna Ultra (I-LOG -> Rec709 LUT) shots to be swapped in from the T7 SSD.",
+  "items": [
+   {
+    "at": 2.3,
+    "to": 3.8,
+    "src": "IMG_7647.mov",
+    "in": 1.5,
+    "why": "'use your pocket camera': Kai filming on a crosswalk (moved from 0.8s, Kai 12/09)"
+   },
+   {
+    "at": 4.533333333333333,
+    "to": 6.233333333333333,
+    "src": "IMG_7650.mov",
+    "in": 2.0,
+    "why": "'Insta360 and Film Tools': POV Luna Ultra, live screen"
+   },
+   {
+    "at": 7.833333333333333,
+    "to": 10.166666666666666,
+    "src": "IMG_7631.mov",
+    "in": 0.5,
+    "why": "'30 minutes of how to use the pocket camera': Kai framing the tripod shot, face visible (swapped in from 15s, Kai 12/09)"
+   },
+   {
+    "at": 12.0667,
+    "to": 13.0667,
+    "src": "../luna/LunaV1.mp4",
+    "in": 4.3,
+    "why": "LUNA (s65 LUT): AMC/IMAX low angle on 'downtown Burbank'"
+   },
+   {
+    "at": 13.0667,
+    "to": 14.4,
+    "src": "IMG_7643.mov",
+    "in": 1.0,
+    "why": "iPhone BTS: Kai filming the Batman statue, 'to actually film'"
+   },
+   {
+    "at": 14.4,
+    "to": 15.5333,
+    "src": "../luna/LunaV1.mp4",
+    "in": 8.0,
+    "why": "LUNA result: Batman push-in, 'on the ground' (BTS -> result pair)"
+   },
+   {
+    "at": 15.533333333333333,
+    "to": 17.433333333333334,
+    "src": "IMG_7629.mov",
+    "in": 0.3,
+    "why": "'where we can lend out and let you use': hands mounting the camera (swapped from 7s, Kai 12/09)"
+   },
+   {
+    "at": 17.433333333333334,
+    "to": 19.033333333333335,
+    "src": "IMG_7651.mov",
+    "in": 0.5,
+    "why": "'your Insta360 Luna Ultra': POV product shot"
+   },
+   {
+    "at": 21.0,
+    "to": 22.2,
+    "src": "../luna/LunaV1.mp4",
+    "in": 23.8,
+    "why": "LUNA: walk-and-talk ending on a smile, 'it's gonna be a lot of fun'"
+   }
+  ],
+  "_luna_source": "Luna shots come from Frame.io '04 DRAFT EXPORTS/Luna Ultra Workshop Announcement V1.mp4' (Mac session cut from T7 '261207 Luna Ultra x Film Tools Workshop/01 - FOOTAGE', s65 LUT applied, 23.976fps). Saved in scratch as luna/LunaV1.mp4."
+ },
+ "v7": [
+  {
+   "src": "C",
+   "in": 1.92,
+   "out": 2.75,
+   "zoom": 1.0,
+   "text": "LOS ANGELES! [snap zoom to face, Kai 12/09]",
+   "punch": {
+    "z": [
+     [
+      0.03,
+      1.0
+     ],
+     [
+      0.17,
+      1.7
+     ],
+     [
+      0.83,
+      1.8
+     ]
+    ],
+    "c": [
+     [
+      0,
+      510,
+      795
+     ],
+     [
+      0.25,
+      585,
+      800
+     ],
+     [
+      0.5,
+      640,
+      860
+     ],
+     [
+      0.83,
+      620,
+      830
+     ]
+    ],
+    "fy": 0.4
+   }
+  },
+  {
+   "src": "A",
+   "in": 2.95,
+   "out": 5.92,
+   "zoom": 1.0,
+   "text": "if you're in the area and you wanna learn how to use your pocket camera"
+  },
+  {
+   "src": "A",
+   "in": 7.06,
+   "out": 11.1,
+   "zoom": 1.12,
+   "text": "I'm partnering with Insta360 and Film Tools to throw a free workshop."
+  },
+  {
+   "src": "A",
+   "in": 11.42,
+   "out": 13.96,
+   "zoom": 1.0,
+   "text": "We're gonna go over 30 minutes of how to use the pocket camera [+0.2s breath of room tone after 'camera' (the 'to' is muted), Kai 12/09]",
+   "mute_at": 13.77,
+   "tone_in": 0.95
+  },
+  {
+   "src": "B",
+   "in": 12.06,
+   "out": 14.95,
+   "zoom": 1.0,
+   "text": "and then walk you around beautiful downtown Burbank"
+  },
+  {
+   "src": "A",
+   "in": 17.72,
+   "out": 25.15,
+   "zoom": 1.12,
+   "text": "to actually film on the ground where we can lend out and let you use your Insta360 Luna Ultra or a borrowed one."
+  },
+  {
+   "src": "A",
+   "in": 25.42,
+   "out": 32.45,
+   "zoom": 1.0,
+   "text": "Come through, it's gonna be a lot of fun. I'll see you on December 12th. Let's go. [holds on the jump]"
+  }
+ ],
+ "v7_broll": {
+  "_note": "v7 timeline (A-roll +0.2s after 10.17s for the breath).",
+  "items": [
+   {
+    "at": 2.3,
+    "to": 3.8,
+    "src": "IMG_7631.mov",
+    "in": 0.5,
+    "why": "'learn how to use your pocket camera': hands on the camera (moved from 7.8s, Kai 12/09). Example frames from Kai may go here."
+   },
+   {
+    "at": 4.533333333333333,
+    "to": 6.233333333333333,
+    "src": "IMG_7651.mov",
+    "in": 0.5,
+    "why": "'Insta360 and Film Tools': Luna unfolds and powers on, pans the street (moved from 17s, Kai 12/09)"
+   },
+   {
+    "at": 7.833333333333333,
+    "to": 10.366666666666665,
+    "src": "IMG_7650.mov",
+    "in": 2.0,
+    "why": "'30 minutes of how to use the pocket camera': POV live screen; also covers the breath after 'camera'"
+   },
+   {
+    "at": 12.2667,
+    "to": 13.2667,
+    "src": "../luna/LunaV1.mp4",
+    "in": 4.3,
+    "why": "LUNA: AMC/IMAX on 'downtown Burbank'"
+   },
+   {
+    "at": 13.2667,
+    "to": 14.6,
+    "src": "IMG_7643.mov",
+    "in": 1.0,
+    "why": "iPhone BTS: filming the Batman statue"
+   },
+   {
+    "at": 14.6,
+    "to": 15.7333,
+    "src": "../luna/LunaV1.mp4",
+    "in": 8.0,
+    "zoom": 1.5,
+    "track": [
+     [
+      0,
+      0.398
+     ],
+     [
+      1.2,
+      0.315
+     ]
+    ],
+    "ty": 0.42,
+    "grade": "eq=gamma=0.82:brightness=-0.02:contrast=1.06:saturation=0.95,vignette=PI/5",
+    "why": "LUNA Batman push-in: head held centre (tracking crop), darker grade (Kai 12/09)"
+   },
+   {
+    "at": 15.733333333333333,
+    "to": 17.633333333333333,
+    "src": "IMG_7629.mov",
+    "in": 0.3,
+    "why": "'lend out and let you use': hands mounting the camera"
+   },
+   {
+    "at": 17.633333333333333,
+    "to": 19.233333333333334,
+    "src": "IMG_7647.mov",
+    "in": 1.5,
+    "why": "'your Insta360 Luna Ultra': Kai filming on the crosswalk (moved from 2s, Kai 12/09)"
+   },
+   {
+    "at": 21.2,
+    "to": 22.4,
+    "src": "../luna/LunaV1.mp4",
+    "in": 23.45,
+    "fit": 0.86,
+    "why": "LUNA smile: earlier in-point with both faces in frame, zoomed out in black bars (Kai 12/09)"
+   }
+  ]
+ },
+ "v8_broll": {
+  "_note": "v7 timeline. Kai's Luna example clips (I-LOG, hand grade: no LUT file here) flash on 'use your pocket camera'.",
+  "items": [
+   {
+    "at": 1.7666666666666666,
+    "to": 2.6,
+    "src": "IMG_7631.mov",
+    "in": 0.5,
+    "why": "'and you wanna learn how': hands on the camera"
+   },
+   {
+    "at": 2.6,
+    "to": 3.066666666666667,
+    "src": "../new/2cfc6e4c-VID_20261002_114209_026_trim.mp4",
+    "in": 0.3,
+    "grade": "curves=all='0/0 0.15/0.06 0.5/0.5 0.85/0.94 1/1',eq=saturation=1.45:gamma=0.95",
+    "track": [
+     [
+      0,
+      0.5
+     ]
+    ],
+    "why": "Luna example (Kai 12/09): street stall"
+   },
+   {
+    "at": 3.066666666666667,
+    "to": 3.466666666666667,
+    "src": "../new/54e9960e-VID_20261002_120128_038_trim.mp4",
+    "in": 0.4,
+    "grade": "curves=all='0/0 0.15/0.06 0.5/0.5 0.85/0.94 1/1',eq=saturation=1.45:gamma=0.95",
+    "track": [
+     [
+      0,
+      0.55
+     ]
+    ],
+    "why": "Luna example: diners at the table"
+   },
+   {
+    "at": 3.466666666666667,
+    "to": 3.8,
+    "src": "../new/5f6c75ea-VID_20260930_211547_333_trim.mp4",
+    "in": 0.4,
+    "grade": "curves=all='0/0 0.15/0.06 0.5/0.5 0.85/0.94 1/1',eq=saturation=1.4:gamma=1.14,colorbalance=rs=-0.08:bs=0.10:rm=0.03:gm=-0.05:rh=0.05:gh=-0.04:bh=-0.02",
+    "track": [
+     [
+      0,
+      0.37
+     ]
+    ],
+    "why": "Luna example: night ride, 'camera' — less yellow, teal shadows / orange skin (Kai 12/09)"
+   },
+   {
+    "at": 4.533333333333333,
+    "to": 6.233333333333333,
+    "src": "IMG_7651.mov",
+    "in": 0.5,
+    "why": "'Insta360 and Film Tools': Luna unfolds and powers on, pans the street (moved from 17s, Kai 12/09)"
+   },
+   {
+    "at": 7.833333333333333,
+    "to": 10.366666666666665,
+    "src": "IMG_7650.mov",
+    "in": 2.0,
+    "why": "'30 minutes of how to use the pocket camera': POV live screen; also covers the breath after 'camera'"
+   },
+   {
+    "at": 12.2667,
+    "to": 13.2667,
+    "src": "../luna/LunaV1.mp4",
+    "in": 4.3,
+    "why": "LUNA: AMC/IMAX on 'downtown Burbank'"
+   },
+   {
+    "at": 13.2667,
+    "to": 14.6,
+    "src": "IMG_7643.mov",
+    "in": 1.0,
+    "why": "iPhone BTS: filming the Batman statue"
+   },
+   {
+    "at": 14.6,
+    "to": 15.7333,
+    "src": "../luna/LunaV1.mp4",
+    "in": 8.0,
+    "zoom": 1.5,
+    "track": [
+     [
+      0,
+      0.398
+     ],
+     [
+      1.2,
+      0.315
+     ]
+    ],
+    "ty": 0.42,
+    "grade": "eq=gamma=0.82:brightness=-0.02:contrast=1.06:saturation=0.95,vignette=PI/5",
+    "why": "LUNA Batman push-in: head held centre (tracking crop), darker grade (Kai 12/09)"
+   },
+   {
+    "at": 15.733333333333333,
+    "to": 17.633333333333333,
+    "src": "IMG_7629.mov",
+    "in": 0.3,
+    "why": "'lend out and let you use': hands mounting the camera"
+   },
+   {
+    "at": 17.633333333333333,
+    "to": 19.233333333333334,
+    "src": "IMG_7647.mov",
+    "in": 1.5,
+    "why": "'your Insta360 Luna Ultra': Kai filming on the crosswalk (moved from 2s, Kai 12/09)"
+   },
+   {
+    "at": 21.2,
+    "to": 22.4,
+    "src": "../luna/LunaV1.mp4",
+    "in": 23.45,
+    "fit": 0.86,
+    "why": "LUNA smile: earlier in-point with both faces in frame, zoomed out in black bars (Kai 12/09)"
+   }
+  ]
+ },
+ "v10": [
+  {
+   "src": "C",
+   "in": 1.92,
+   "out": 2.75,
+   "zoom": 1.0,
+   "text": "LOS ANGELES! [snap zoom to face, Kai 12/09]",
+   "punch": {
+    "z": [
+     [
+      0.03,
+      1.0
+     ],
+     [
+      0.17,
+      1.7
+     ],
+     [
+      0.83,
+      1.8
+     ]
+    ],
+    "c": [
+     [
+      0,
+      510,
+      795
+     ],
+     [
+      0.25,
+      585,
+      800
+     ],
+     [
+      0.5,
+      640,
+      860
+     ],
+     [
+      0.83,
+      620,
+      830
+     ]
+    ],
+    "fy": 0.4
+   }
+  },
+  {
+   "src": "A",
+   "in": 2.95,
+   "out": 5.92,
+   "zoom": 1.0,
+   "text": "if you're in the area and you wanna learn how to use your pocket camera"
+  },
+  {
+   "src": "A",
+   "in": 7.06,
+   "out": 11.1,
+   "zoom": 1.12,
+   "text": "I'm partnering with Insta360 and Film Tools to throw a free workshop."
+  },
+  {
+   "src": "A",
+   "in": 11.42,
+   "out": 13.78,
+   "zoom": 1.0,
+   "text": "We're gonna go over 30 minutes of how to use the pocket camera [cut right after 'camera', breath removed so 'and' comes sooner, Kai 12/09 v9 note]"
+  },
+  {
+   "src": "B",
+   "in": 12.06,
+   "out": 14.95,
+   "zoom": 1.0,
+   "text": "and then walk you around beautiful downtown Burbank"
+  },
+  {
+   "src": "A",
+   "in": 17.72,
+   "out": 25.15,
+   "zoom": 1.12,
+   "text": "to actually film on the ground where we can lend out and let you use your Insta360 Luna Ultra or a borrowed one."
+  },
+  {
+   "src": "A",
+   "in": 25.42,
+   "out": 32.45,
+   "zoom": 1.0,
+   "text": "Come through, it's gonna be a lot of fun. I'll see you on December 12th. Let's go. [holds on the jump]"
+  }
+ ],
+ "v10_broll": {
+  "_note": "v10 = Kai's Frame.io notes on v9 (12/09). Timeline after 10.2s is 5 frames earlier than v9.",
+  "items": [
+   {
+    "at": 1.7667,
+    "to": 2.6,
+    "src": "IMG_7631.mov",
+    "in": 0.5
+   },
+   {
+    "at": 2.6,
+    "to": 3.8,
+    "src": "IMG_7651.mov",
+    "in": 0.5,
+    "note": "camera in hand (was at 0:04), Kai v9 note"
+   },
+   {
+    "at": 3.8,
+    "to": 4.6667,
+    "src": "../new/2cfc6e4c-VID_20261002_114209_026_trim.mp4",
+    "in": 0.3,
+    "grade": "curves=all='0/0 0.15/0.06 0.5/0.5 0.85/0.94 1/1',eq=saturation=1.45:gamma=0.95",
+    "box": {
+     "s": 2160,
+     "cx": 0.5
+    }
+   },
+   {
+    "at": 4.6667,
+    "to": 5.5333,
+    "src": "../new/54e9960e-VID_20261002_120128_038_trim.mp4",
+    "in": 0.4,
+    "box": {
+     "s": 2160,
+     "cx": 0.55
+    }
+   },
+   {
+    "at": 5.5333,
+    "to": 6.3667,
+    "src": "../new/5f6c75ea-VID_20260930_211547_333_trim.mp4",
+    "in": 0.4,
+    "grade": "curves=all='0/0 0.15/0.06 0.5/0.5 0.85/0.94 1/1',eq=saturation=1.4:gamma=1.14,colorbalance=rs=-0.08:bs=0.10:rm=0.03:gm=-0.05:rh=0.05:gh=-0.04:bh=-0.02",
+    "box": {
+     "s": 2160,
+     "cx": 0.4
+    }
+   },
+   {
+    "at": 7.8333,
+    "to": 10.2,
+    "src": "IMG_7650.mov",
+    "in": 2.0
+   },
+   {
+    "at": 12.1,
+    "to": 13.1,
+    "src": "../luna/LunaV1.mp4",
+    "in": 4.3
+   },
+   {
+    "at": 13.1,
+    "to": 14.4333,
+    "src": "IMG_7643.mov",
+    "in": 1.0
+   },
+   {
+    "at": 14.4333,
+    "to": 15.5667,
+    "src": "../luna/LunaV1.mp4",
+    "in": 8.0,
+    "grade": "eq=gamma=0.82:brightness=-0.02:contrast=1.06:saturation=0.95",
+    "box": {
+     "s": 1080,
+     "cx": 0.5,
+     "cy": 0.37
+    },
+    "note": "Batman 1:1 box, widest the 1080-wide source allows; head centred vertically (sits ~120-200px left of centre because the statue is at the source's left edge)"
+   },
+   {
+    "at": 15.5667,
+    "to": 17.4667,
+    "src": "IMG_7629.mov",
+    "in": 0.3
+   },
+   {
+    "at": 17.4667,
+    "to": 19.0667,
+    "src": "IMG_7647.mov",
+    "in": 1.5
+   },
+   {
+    "at": 21.0333,
+    "to": 22.2333,
+    "src": "../luna/LunaV1.mp4",
+    "in": 23.45,
+    "fit": 0.86,
+    "note": "placeholder until the split-screen clips arrive"
+   }
+  ]
+ }
 }
