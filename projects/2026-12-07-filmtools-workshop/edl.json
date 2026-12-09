@@ -659,10 +659,9 @@
    {
     "at": 21.0333,
     "to": 22.2333,
-    "src": "../luna/LunaV1.mp4",
-    "in": 23.45,
-    "fit": 0.86,
-    "note": "placeholder until the split-screen clips arrive"
+    "src": "../split/split_v10.mp4",
+    "in": 0,
+    "note": "3-way split (Kai v9 note): top VID_20261207_123957_139 @4.0, centre LunaV1 smile @23.45, bottom VID_20261207_125535_150 @7.0; 1080x636 panels, 6px gutters; I-LOG graded with curves+sat (no LUT available). Built by the ffmpeg command in FEEDBACK_LOG v10b."
    }
   ]
  }
