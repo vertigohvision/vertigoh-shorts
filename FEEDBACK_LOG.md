@@ -58,6 +58,7 @@ posted 2026-10-15 → 11-06.*
 - v8 preview (12/09): example clips flash on "your pocket camera" (2.6–3.8s) after the hands-on shot. Hand grade (curves + saturation; no I-LOG LUT file here). Voice chain: highpass 90, afftdn, -2dB @250, +2dB @3.5k, de-ess, gentle gate, 2:1 comp. About +4.6 dB voice over street noise. -14.4 LUFS. Still waiting on: logo files (they came through as pasted images, not files) and the music file (audiio.com is blocked here and needs Kai's login).
 - v8b (12/09), Kai: night clip less yellow, toward orange/teal → colorbalance (teal shadows, warm mids/highs, -green).
 - v9 (12/09): logos from Kai's links (filmtools.com PNG, Wikimedia Insta360 PNG), black → white, Film Tools red kept, soft shadow baked in (`assets/*_ov.png`). Insta360 500px wide at 4.63s (y 1280) and 18.23s (y 1120); Film Tools 620px at 5.67s (y 1280). The Insta360 logo is all one colour, so there's no yellow to keep. Environment now allows audiio.com, filmtools.com and Wikimedia. Audiio downloads need Kai's login, so the music is still pending.
+- Shared (12/09, Kai): v9 draft to Frame.io 04 DRAFT EXPORTS; editable package to 06 CLOUD EDIT PACKAGE v9 (`EDIT_PACKAGE.md` here). Sent to the Mac session "Insta360 filmtools workshop announcement". That session already holds the licensed California Surf WAV (T7 `02 - ASSETS/Music/`). Audiio licence note: end clients with over 100 employees need an enterprise upgrade.
 - Posted:
 - 7-day numbers:
 - Lesson:
