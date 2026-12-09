@@ -52,6 +52,44 @@
 
 Default caption baseline: y≈1250. `[RULE · platform UI]`
 
+## 2b. First-draft checklist: Kai's house style (V1 → v10b, Film Tools promo)
+
+The Film Tools promo took 11 rounds (V1/V2 → v10b) to reach a final Kai posted. Almost every note
+was about something on this list, so a first draft should already do all of it. `[RULE · Kai, 12/07–12/09]`
+
+**Cut and pacing**
+- Cuts frame-exact (no 1–2 frame A-roll flashes at a B-roll edge). Listen to every out-point:
+  never clip the last word, but don't leave a gap either. Sentence joins under ~0.1s; cut a
+  run-on word instead of padding it with room tone.
+- Stay on A-roll for the first ~1s. Open with a snap zoom to the face on the hook line (the place
+  name), in ALL CAPS.
+- Pick the take where the location changes on the place word ("downtown Burbank").
+
+**B-roll**
+- Literal matching: show what's being said as it's said (product in hand on "pocket camera"; the
+  product's own footage on "use your pocket camera"; the person's face on "I'll see you").
+- Camera sample footage (16:9 or a tight close-up) goes in a ~1:1 box on black so more of the frame
+  shows. Several angles of one moment become an even 3-way split (thin black gutters). Faces
+  centred in every crop.
+- Grade every log clip; nothing ships flat. Kai caught the ungraded stall shot at 4.7s in v10b.
+  Night: orange/teal, not yellow. Statues and props: darker and moodier.
+
+**Text**
+- Captions: Montserrat SemiBold, 1 word per card, static, soft blurred shadow, real punctuation
+  and capitals, y≈1120. Brand, place and date keywords in ExtraBold. Captions never cover faces,
+  logos or the product: move them per shot, never mid-shot. In a split, put them on a seam.
+- Brand names spoken → their white logos in place of the word. A pair ("Insta360 and Film Tools")
+  stacks, "& <second>" added on its word, and both hold to the cut.
+- End card: logo lockup on top, then the offer line big (2 lines if needed), date biggest, place
+  line big. Hold ~2.4s after the last word.
+
+**Audio**
+- Voice untouched: loudness-normalise only, no EQ, denoise, gate or compression.
+- Music from Audiio, starting at the track's beat drop, ~12 dB under the voice while talking
+  (`scripts/mix_music.sh`, default GAP 9). It can come up on the end card.
+
+**Delivery:** render at CRF 16 / slow preset, AAC 256k, then follow the delivery steps in CLAUDE.md.
+
 ## 3. Captions
 
 - Two modes, picked per shot: `[RULE · Kai 11/21]`
@@ -247,6 +285,9 @@ BetaFPV Pavo25 · TBS Tango II · Hollyland · Red Bull · Streamer Games · Pog
 ---
 
 ## Change log
+
+- **v1.1 (2026-12-09):** §2b first-draft checklist, distilled from V1 → v10b of the Film Tools promo
+  (11 rounds), so the next short needs fewer revisions. Added: grade every log clip.
 
 - **v1.0 (2026-12-09):** Kai's v9 notes: no voice processing; music starts at the beat drop, ≥6–10 dB
   under the voice; 1:1 box on black for camera sample footage (exception to "never letterbox");
