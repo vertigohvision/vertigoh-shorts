@@ -49,6 +49,7 @@ posted 2026-10-15 → 11-06.*
 - Changes made: cut-in in-point 12.00→12.06 (caught the tail of "workshop"); LA from 7656 1.92–2.75; 7 iPhone B-roll overlays (`edl.json` v2_broll, `scripts/broll_overlay.py`). Luna shots pending SSD access. → playbook v0.6 (2 rules)
 - Kai's notes (12/08): jump cut at ~9s → 2-frame A-roll flash from frame rounding; cuts now frame-exact.
 - Kai's notes (12/09): no B-roll at 0–1s (stay on A-roll, jump cut OK); move the crosswalk B-roll to "use your pocket camera"; "camera" was clipped (out 5.78→5.92); swap the 7s and 15s B-roll (face-visible shot to 7s); hold the end through the jump; captions Montserrat Regular, 1–2 words. → playbook v0.7. Luna video still not in Frame.io (only stills in 05 FINAL EXPORTS).
+- v4 (12/09): Luna shots taken from the Mac session's graded export (Frame.io 04 DRAFT EXPORTS/Luna Ultra Workshop Announcement V1, s65 LUT): AMC/IMAX on "Burbank", iPhone BTS of filming Batman then the Luna Batman push-in, walk-and-talk smile on "a lot of fun". Schedule from that session: talk 12:00 PM at Film Tools, photowalk 12:30–2:30.
 - Posted:
 - 7-day numbers:
 - Lesson:

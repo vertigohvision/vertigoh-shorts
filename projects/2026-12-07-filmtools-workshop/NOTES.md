@@ -83,3 +83,10 @@ Captions: one word at a time over A-roll; 3–5 word chunks over B-roll (playboo
    Option: open on 7650 POV of the Luna Ultra under the title card, then cut to A-roll on "pocket camera".
 3. **"Lend out ... or a borrowed one"** is a little tangled. V3 option: take 7654 through "...hands-on experience with
    the Insta360 Luna Ultra" (cleaner, 22s) but lose the loaner info. Or keep it and add the text "Free loaner cameras".
+
+## Luna Ultra footage (12/09)
+Raw clips: Kai's T7 `/Volumes/GOH T7 BLUE/01 ACTIVE PROJECTS/261207 Luna Ultra x Film Tools Workshop/01 - FOOTAGE/` (Mac only).
+Graded (s65 LUT) selects: Frame.io `261207 Luna Ultra x Film Tools Workshop/04 DRAFT EXPORTS/Luna Ultra Workshop Announcement V1.mp4`
+(25.4s, 23.976fps, made by the Mac session). Shots: 0–4.1 Granville walk-up, 4.1–7.1 AMC/IMAX, 7.1–10.7 Batman push-in,
+10.7–13 Christmas tree, 13–16 leaves, 16–19.3 Kai in sun flare, 19.3–22.4 selfie walk past mural, 22.4–25.4 walk-and-talk smile.
+**Workshop schedule (from that session):** talk 12:00–12:30 PM at Film Tools, photowalk 12:30–2:30, group photo 2:30–2:45.

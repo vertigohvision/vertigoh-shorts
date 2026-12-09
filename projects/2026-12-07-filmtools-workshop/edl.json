@@ -133,18 +133,25 @@
         "why": "'30 minutes of how to use the pocket camera': Kai framing the tripod shot, face visible (swapped in from 15s, Kai 12/09)"
       },
       {
-        "at": 12.066666666666666,
-        "to": 13.733333333333333,
-        "src": "IMG_7643.mov",
-        "in": 1.0,
-        "why": "'downtown Burbank': Batman statue"
+        "at": 12.0667,
+        "to": 13.0667,
+        "src": "../luna/LunaV1.mp4",
+        "in": 4.3,
+        "why": "LUNA (s65 LUT): AMC/IMAX low angle on 'downtown Burbank'"
       },
       {
-        "at": 13.733333333333333,
-        "to": 15.533333333333333,
-        "src": "IMG_7649.mov",
+        "at": 13.0667,
+        "to": 14.4,
+        "src": "IMG_7643.mov",
         "in": 1.0,
-        "why": "'actually film on the ground'"
+        "why": "iPhone BTS: Kai filming the Batman statue, 'to actually film'"
+      },
+      {
+        "at": 14.4,
+        "to": 15.5333,
+        "src": "../luna/LunaV1.mp4",
+        "in": 8.0,
+        "why": "LUNA result: Batman push-in, 'on the ground' (BTS -> result pair)"
       },
       {
         "at": 15.533333333333333,
@@ -159,7 +166,15 @@
         "src": "IMG_7651.mov",
         "in": 0.5,
         "why": "'your Insta360 Luna Ultra': POV product shot"
+      },
+      {
+        "at": 21.0,
+        "to": 22.2,
+        "src": "../luna/LunaV1.mp4",
+        "in": 23.8,
+        "why": "LUNA: walk-and-talk ending on a smile, 'it's gonna be a lot of fun'"
       }
-    ]
+    ],
+    "_luna_source": "Luna shots come from Frame.io '04 DRAFT EXPORTS/Luna Ultra Workshop Announcement V1.mp4' (Mac session cut from T7 '261207 Luna Ultra x Film Tools Workshop/01 - FOOTAGE', s65 LUT applied, 23.976fps). Saved in scratch as luna/LunaV1.mp4."
   }
 }
