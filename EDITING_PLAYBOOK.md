@@ -62,6 +62,14 @@ Default caption baseline: y≈1250. `[RULE · platform UI]`
   --mode pair`), key phrases kept together (Film Tools, Luna Ultra, December 12th). Brand, place and
   product keywords (Film Tools, Insta360, downtown Burbank, Los Angeles) go one weight up in
   ExtraBold (`--emph`). Captions sit around y≈1120, not 1250. `[RULE · Kai 12/09]`
+- **Update (Kai 12/09, v7 notes): 1 word per card** (`--mode one`; names like LOS ANGELES, Luna Ultra,
+  December 12th stay whole), **static** (no pop, `--static`), **soft blurred shadow** instead of a hard
+  outline (`--soft`), and **real punctuation and capitalization** ("pocket camera," with the comma).
+  When a brand is said (Insta360, Film Tools), show its logo in place of the word (white wordmark,
+  brand colour kept). The opening place name gets a comedic snap zoom to the face and goes ALL CAPS.
+  `[RULE · Kai 12/09]`
+- **Keep captions at one height through a shot.** Only move them at a shot change, and only when they
+  would cover something. Kai noticed a mid-shot jump. `[RULE · Kai 12/09]`
 - **Never cover a logo or the product.** When a shot shows a brand mark, a camera screen or the
   product being pitched, move the caption for that shot only (`--zone "START-END=Y"`), usually below
   the grip and above y 1500. `[RULE · Kai 12/09]`
@@ -235,6 +243,8 @@ BetaFPV Pavo25 · TBS Tango II · Hollyland · Red Bull · Streamer Games · Pog
 
 ## Change log
 
+- **v0.9 (2026-12-09):** 1-word static captions, soft shadow, real punctuation, logos for brand names,
+  snap zoom on the opening line, give the last word of a line a breath before a cut.
 - **v0.8 (2026-12-09):** Kai's notes: captions SemiBold, keywords ExtraBold, higher (y≈1120);
   per-shot moves so captions never cover a logo or the product.
 - **v0.7 (2026-12-09):** Kai's notes: Montserrat Regular 1–2 word captions; full decay on out-points;

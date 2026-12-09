@@ -5,6 +5,12 @@ Usage: broll_overlay.py AROLL.mp4 EDL.json KEY SRC_DIR OUT.mp4
 EDL[KEY]["items"] = [{at, to, src, in, [lut], [zoom]}]: output times at/to, source in-point.
 Each item is rendered to 1080x1920 30fps first (optional .cube LUT via lut=, e.g. Luna Ultra
 I-LOG -> Rec709), then overlaid with enable windows. Audio is copied from the A-roll.
+Optional item keys:
+  track: [[t, x_frac], ...]  horizontal crop centre over time (0..1 of the zoomed frame), to keep
+         a subject centred while punching in (needs zoom > 1)
+  ty: vertical crop centre (0..1), default 0.5
+  fit: 0.85  shrink the shot inside black bars (zoom out past the frame edges)
+  grade: extra ffmpeg filters after the LUT, e.g. "eq=gamma=0.85:brightness=-0.03"
 """
 import argparse, json, pathlib, subprocess, tempfile
 
@@ -19,8 +25,18 @@ with tempfile.TemporaryDirectory() as td:
     for n, it in enumerate(items):
         d = (round(it["to"] * 30) - round(it["at"] * 30)) / 30 + 0.5; z = it.get("zoom", 1.0)
         w, h = int(round(1080 * z / 2) * 2), int(round(1920 * z / 2) * 2)
-        vf = (f"lut3d='{it['lut']}'," if it.get("lut") else "") + \
-             f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,fps=30,setsar=1"
+        vf = (f"lut3d='{it['lut']}'," if it.get("lut") else "") + (f"{it['grade']}," if it.get("grade") else "")
+        if it.get("track"):
+            tk = it["track"]; e = f"{tk[-1][1]}"
+            for (t0, v0), (t1, v1) in reversed(list(zip(tk, tk[1:]))):
+                e = f"if(lt(t,{t1}),{v0}+({v1}-{v0})*(t-{t0})/{t1-t0},{e})"
+            crop = f"crop=1080:1920:x='max(0,min(iw-1080,iw*({e})-540))':y='max(0,min(ih-1920,ih*{it.get('ty',0.5)}-960))'"
+        else:
+            crop = "crop=1080:1920"
+        vf += f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,{crop},fps=30,setsar=1"
+        if it.get("fit"):
+            fw, fh = int(1080 * it["fit"] / 2) * 2, int(1920 * it["fit"] / 2) * 2
+            vf += f",scale={fw}:{fh},pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black"
         p = pathlib.Path(td) / f"b{n:02d}.mp4"
         subprocess.run([*ff, "-ss", str(it["in"]), "-t", f"{d:.3f}", "-i", str(pathlib.Path(a.src_dir) / it["src"]),
                         "-an", "-vf", vf, "-c:v", "libx264", "-preset", "fast", "-crf", "12",
