@@ -47,6 +47,8 @@ posted 2026-10-15 → 11-06.*
 - Choices I made & why: cut the doubled "best of your ability / best disposal"; punch-ins hide same-angle jumps; V2 cuts to the Burbank take right on "downtown Burbank" for a location change mid-video. Notes + B-roll plan in `projects/2026-12-07-filmtools-workshop/NOTES.md`
 - Kai's notes (12/07): go with V2. Stutter after "pocket camera" at 0:10. Swap "Los Angeles" for the one in IMG_7656. Start the B-roll; add Luna Ultra shots (I-LOG to Rec709 65 LUT) from the T7 SSD.
 - Changes made: cut-in in-point 12.00→12.06 (caught the tail of "workshop"); LA from 7656 1.92–2.75; 7 iPhone B-roll overlays (`edl.json` v2_broll, `scripts/broll_overlay.py`). Luna shots pending SSD access. → playbook v0.6 (2 rules)
+- Kai's notes (12/08): jump cut at ~9s → 2-frame A-roll flash from frame rounding; cuts now frame-exact.
+- Kai's notes (12/09): no B-roll at 0–1s (stay on A-roll, jump cut OK); move the crosswalk B-roll to "use your pocket camera"; "camera" was clipped (out 5.78→5.92); swap the 7s and 15s B-roll (face-visible shot to 7s); hold the end through the jump; captions Montserrat Regular, 1–2 words. → playbook v0.7. Luna video still not in Frame.io (only stills in 05 FINAL EXPORTS).
 - Posted:
 - 7-day numbers:
 - Lesson:

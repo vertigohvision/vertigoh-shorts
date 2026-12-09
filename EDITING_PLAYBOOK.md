@@ -58,6 +58,9 @@ Default caption baseline: y≈1250. `[RULE · platform UI]`
     the words carry the moment.
   - **3–5 words at a time**: when a lot is happening on screen (FPV, split screen, busy B-roll),
     so the eye isn't pulled away from the action.
+- **Kai's current pick (12/09, Film Tools promo): Montserrat Regular, max 1–2 words on screen** (`captions.py
+  --mode pair`), key phrases kept together (Film Tools, Luna Ultra, December 12th). Overrides the
+  SemiBold default until Kai says otherwise. `[RULE · Kai 12/09]`
 - White text, 2.5px black outline, soft shadow, sentence case. `[HYPOTHESIS]` Test ALL CAPS on
   hooks only.
 - The hook line can be larger and placed higher (y≈700) as on-screen title text, separate from
@@ -156,6 +159,10 @@ Default caption baseline: y≈1250. `[RULE · platform UI]`
   boundaries drift ~40ms; an in-point 0.04s early left the tail of "workshop" in and read as a
   stutter. Look at short-window (10ms) energy and start after the previous word decays.
   `[RULE · Kai 12/07, filmtools-workshop]`
+- **Out-points too: leave the last word's full decay** (here 0.1s past Whisper's end time); a clipped
+  "camera" was noticed. `[RULE · Kai 12/09]`
+- **Let a physical button play out** (the jump after "Let's go") even past the last line; it's
+  the payoff, not an outro. `[RULE · Kai 12/09]`
 - **Take each line's best delivery from any take**, even a false start: the 7656 "Los Angeles!"
   (close, pointing, sign in frame) beat the main take's walk-in. `[RULE · Kai 12/07]`
 - **Keep imperfect, human moments** ("blew out a lot of stuff, but it's okay"). They make it
@@ -223,6 +230,9 @@ BetaFPV Pavo25 · TBS Tango II · Hollyland · Red Bull · Streamer Games · Pog
 ---
 
 ## Change log
+
+- **v0.7 (2026-12-09):** Kai's notes: Montserrat Regular 1–2 word captions; full decay on out-points;
+  hold on a physical button.
 
 - **v0.6 (2026-12-07):** From Kai's notes on the Film Tools promo: check in-points against audio energy;
   take each line's best delivery from any take.
