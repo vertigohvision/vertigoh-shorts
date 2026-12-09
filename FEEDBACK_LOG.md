@@ -51,6 +51,7 @@ posted 2026-10-15 → 11-06.*
 - Kai's notes (12/09): no B-roll at 0–1s (stay on A-roll, jump cut OK); move the crosswalk B-roll to "use your pocket camera"; "camera" was clipped (out 5.78→5.92); swap the 7s and 15s B-roll (face-visible shot to 7s); hold the end through the jump; captions Montserrat Regular, 1–2 words. → playbook v0.7. Luna video still not in Frame.io (only stills in 05 FINAL EXPORTS).
 - v4 (12/09): Luna shots taken from the Mac session's graded export (Frame.io 04 DRAFT EXPORTS/Luna Ultra Workshop Announcement V1, s65 LUT): AMC/IMAX on "Burbank", iPhone BTS of filming Batman then the Luna Batman push-in, walk-and-talk smile on "a lot of fun". Schedule from that session: talk 12:00 PM at Film Tools, photowalk 12:30–2:30.
 - v5 (12/09): end card from 25.1s (after the last caption) to the end: "FREE pocket camera workshop / Dec 12 · 12 PM / Film Tools · Burbank" (Montserrat; date bold), placed below the jump, above the bottom UI zone. No RSVP link yet (Kai).
+- v6 (12/09), Kai: captions higher (1250→1120), Montserrat SemiBold, keywords ExtraBold (Film Tools, Insta360, downtown Burbank, Los Angeles, plus Luna Ultra and December 12th). POV Luna shots (4.5–6.2s, 17.4–19.0s) captions dropped to y 1330 below the Insta360 logo; walk-and-talk (21–22.2s) at 1420 to stay off faces. → playbook v0.8
 - Posted:
 - 7-day numbers:
 - Lesson:

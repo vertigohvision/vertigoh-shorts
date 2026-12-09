@@ -28,6 +28,9 @@ ap.add_argument("--upper", action="store_true", help="UPPERCASE captions")
 ap.add_argument("--keep", nargs="*", default=[], help="pair mode: phrases kept on one card")
 ap.add_argument("--strip", action="store_true", help="drop commas/periods")
 ap.add_argument("--bold", type=int, default=0, help="1 = bold")
+ap.add_argument("--emph", nargs="*", default=[], help="keywords/phrases set in --emph-font")
+ap.add_argument("--emph-font", default="Montserrat ExtraBold")
+ap.add_argument("--zone", nargs="*", default=[], help='"START-END=Y": captions starting in this window sit at Y (e.g. to clear a logo)')
 a = ap.parse_args()
 
 words = [w for w in json.load(open(a.words)) if a.start <= w["start"] < a.end]
@@ -95,6 +98,17 @@ else:
     for c in chunks:
         events.append((c[0]["start"], c[-1]["end"] + 0.15,
                        pos + POP + " ".join(clean(w["word"]) for w in c)))
+
+zones = [(float(z.split("=")[0].split("-")[0]), float(z.split("=")[0].split("-")[1]), int(z.split("=")[1])) for z in a.zone]
+def place(st, txt):
+    y = next((zy for z0, z1, zy in zones if z0 <= st < z1), a.y)
+    return txt.replace(pos, rf"{{\pos(540,{y})}}", 1)
+def emph(txt):
+    for ph in sorted(a.emph, key=len, reverse=True):
+        txt = re.sub(rf"(?i)(?<![\w]){re.escape(ph)}(?![\w])",
+                     lambda m: rf"{{\fn{a.emph_font}}}{m.group(0)}{{\fn{a.font}}}", txt)
+    return txt
+events = [(st, en, emph(place(st, txt))) for st, en, txt in events]
 
 with open(a.out, "w") as f:
     f.write(header)

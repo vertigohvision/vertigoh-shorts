@@ -58,9 +58,13 @@ Default caption baseline: y≈1250. `[RULE · platform UI]`
     the words carry the moment.
   - **3–5 words at a time**: when a lot is happening on screen (FPV, split screen, busy B-roll),
     so the eye isn't pulled away from the action.
-- **Kai's current pick (12/09, Film Tools promo): Montserrat Regular, max 1–2 words on screen** (`captions.py
-  --mode pair`), key phrases kept together (Film Tools, Luna Ultra, December 12th). Overrides the
-  SemiBold default until Kai says otherwise. `[RULE · Kai 12/09]`
+- **Kai's current pick (12/09, Film Tools promo): Montserrat SemiBold, max 1–2 words on screen** (`captions.py
+  --mode pair`), key phrases kept together (Film Tools, Luna Ultra, December 12th). Brand, place and
+  product keywords (Film Tools, Insta360, downtown Burbank, Los Angeles) go one weight up in
+  ExtraBold (`--emph`). Captions sit around y≈1120, not 1250. `[RULE · Kai 12/09]`
+- **Never cover a logo or the product.** When a shot shows a brand mark, a camera screen or the
+  product being pitched, move the caption for that shot only (`--zone "START-END=Y"`), usually below
+  the grip and above y 1500. `[RULE · Kai 12/09]`
 - White text, 2.5px black outline, soft shadow, sentence case. `[HYPOTHESIS]` Test ALL CAPS on
   hooks only.
 - The hook line can be larger and placed higher (y≈700) as on-screen title text, separate from
@@ -231,6 +235,8 @@ BetaFPV Pavo25 · TBS Tango II · Hollyland · Red Bull · Streamer Games · Pog
 
 ## Change log
 
+- **v0.8 (2026-12-09):** Kai's notes: captions SemiBold, keywords ExtraBold, higher (y≈1120);
+  per-shot moves so captions never cover a logo or the product.
 - **v0.7 (2026-12-09):** Kai's notes: Montserrat Regular 1–2 word captions; full decay on out-points;
   hold on a physical button.
 
